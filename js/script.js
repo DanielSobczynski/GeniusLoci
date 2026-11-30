@@ -5,6 +5,45 @@ const translations = {
         navPortfolio: "Portfolio",
         navContact: "Kontakt",
 
+        navPackages: "Pakiety",
+        packagesTitle: "Gotowe pakiety usług GIS",
+        packagesIntro: "Konkretne rozwiązania dla nieruchomości, biznesu i zespołów pracujących z danymi przestrzennymi.",
+        packageCta: "Zapytaj o wycenę",
+        packagesNoteTitle: "Nie wiesz, który pakiet wybrać?",
+        packagesNoteText: "Opisz problem i oczekiwany rezultat — dobiorę odpowiedni zakres. Podane kwoty są orientacyjne; ostateczna cena i termin są potwierdzane po ocenie danych, obszaru i złożoności zadania.",
+        packagesLegal: "Spatial Property Check ma charakter informacyjny i nie zastępuje opinii prawnej, urbanistycznej ani pełnego due diligence nieruchomości.",
+        packageInquiryPrefix: "Wybrany pakiet: ",
+        pkg1Kicker: "Nieruchomości",
+        pkg1Desc: "Przestrzenna ocena działki lub nieruchomości przed zakupem, sprzedażą albo rozpoczęciem inwestycji.",
+        pkg1Item1: "Otoczenie, infrastruktura i dostępność",
+        pkg1Item2: "Uwarunkowania przestrzenne i kontekst MPZP",
+        pkg1Item3: "Mapa tematyczna i zwięzły raport PDF",
+        pkg1Price: "od 400 zł",
+        pkg2Kicker: "Dane i automatyzacja",
+        pkg2Desc: "Usprawnienie powtarzalnej pracy z tabelami, plikami i danymi przestrzennymi.",
+        pkg2Item1: "Łączenie, czyszczenie i standaryzacja danych",
+        pkg2Item2: "Geokodowanie lub operacje przestrzenne",
+        pkg2Item3: "Prosty skrypt Python lub automatyczny raport",
+        pkg2Price: "od 500 zł",
+        pkg3Kicker: "Jakość danych GIS",
+        pkg3Desc: "Porządkowanie i naprawa danych GIS, które są niespójne, błędne lub trudne do dalszego wykorzystania.",
+        pkg3Item1: "Naprawa geometrii i kontrola poprawności",
+        pkg3Item2: "Transformacje układów współrzędnych",
+        pkg3Item3: "Deduplikacja i konwersja formatów",
+        pkg3Price: "od 400 zł",
+        pkg4Kicker: "Procesy GIS B2B",
+        pkg4Desc: "Automatyzacja powtarzalnych procesów przetwarzania i aktualizacji danych w środowisku GIS.",
+        pkg4Item1: "Modelowanie procesu i dobór narzędzi",
+        pkg4Item2: "Skrypt Python / ArcPy lub workflow FME",
+        pkg4Item3: "Testy, walidacja i dokumentacja uruchomienia",
+        pkg4Price: "od 1 000 zł",
+        pkg5Kicker: "Lokalizacja i routing",
+        pkg5Desc: "Analiza dostępności, lokalizacji i sieci transportowych wspierająca decyzje biznesowe i logistyczne.",
+        pkg5Item1: "Izochrony i obszary obsługi",
+        pkg5Item2: "Porównanie lokalizacji i dostępności",
+        pkg5Item3: "Routing i analiza sieciowa",
+        pkg5Price: "od 800 zł",
+
         heroSubtitle: "Specjalistyczny konsulting GIS",
         heroTitle: "Analizy przestrzenne GIS dla nieruchomości i biznesu",
         heroDesc: "Duch miejsca ukryty w danych. Analizy przestrzenne, wizualizacje, modelowanie terenu i automatyzacja przetwarzania danych dla biznesu, nauki i rynku nieruchomości.",
@@ -98,6 +137,45 @@ const translations = {
         navPortfolio: "Portfolio",
         navContact: "Contact",
 
+        navPackages: "Packages",
+        packagesTitle: "GIS Service Packages",
+        packagesIntro: "Practical solutions for real estate, business, and teams working with geospatial data.",
+        packageCta: "Request a quote",
+        packagesNoteTitle: "Not sure which package is right for you?",
+        packagesNoteText: "Describe your problem and desired outcome, and I will recommend the appropriate scope. Prices are indicative; the final quote and delivery time are confirmed after reviewing the data, area, and task complexity.",
+        packagesLegal: "Spatial Property Check is an informational service and does not replace legal or planning advice or full real estate due diligence.",
+        packageInquiryPrefix: "Selected package: ",
+        pkg1Kicker: "Real Estate",
+        pkg1Desc: "A spatial assessment of a plot or property before purchase, sale, or investment.",
+        pkg1Item1: "Surroundings, infrastructure, and accessibility",
+        pkg1Item2: "Spatial constraints and local zoning context",
+        pkg1Item3: "Thematic map and concise PDF report",
+        pkg1Price: "from PLN 400",
+        pkg2Kicker: "Data & Automation",
+        pkg2Desc: "Streamlining repetitive work with spreadsheets, files, and geospatial data.",
+        pkg2Item1: "Data merging, cleaning, and standardization",
+        pkg2Item2: "Geocoding or spatial operations",
+        pkg2Item3: "A simple Python script or automated report",
+        pkg2Price: "from PLN 500",
+        pkg3Kicker: "GIS Data Quality",
+        pkg3Desc: "Cleaning and repairing GIS data that is inconsistent, invalid, or difficult to reuse.",
+        pkg3Item1: "Geometry repair and validation",
+        pkg3Item2: "Coordinate reference system transformations",
+        pkg3Item3: "Deduplication and format conversion",
+        pkg3Price: "from PLN 400",
+        pkg4Kicker: "GIS Workflows B2B",
+        pkg4Desc: "Automating repetitive data processing and update workflows in a GIS environment.",
+        pkg4Item1: "Workflow assessment and tool selection",
+        pkg4Item2: "Python / ArcPy script or FME workflow",
+        pkg4Item3: "Testing, validation, and run documentation",
+        pkg4Price: "from PLN 1,000",
+        pkg5Kicker: "Location & Routing",
+        pkg5Desc: "Accessibility, location, and transport network analysis to support business and logistics decisions.",
+        pkg5Item1: "Isochrones and service areas",
+        pkg5Item2: "Location and accessibility comparison",
+        pkg5Item3: "Routing and network analysis",
+        pkg5Price: "from PLN 800",
+
         heroSubtitle: "Specialized GIS Consultancy",
         heroTitle: "GIS Spatial Analysis for Real Estate and Business",
         heroDesc: "The spirit of a place revealed through data. Spatial analysis, visualization, terrain modeling, and data processing automation for business, research, and real estate.",
@@ -187,6 +265,18 @@ const translations = {
 };
 
 
+let selectedPackageName = "";
+
+function updateSelectedPackageLine() {
+    const selectedPackageLine = document.getElementById('selected-package');
+    if (!selectedPackageLine || !selectedPackageName) return;
+    const lang = document.documentElement.lang === 'en' ? 'en' : 'pl';
+    const prefix = translations[lang].packageInquiryPrefix || '';
+    selectedPackageLine.textContent = prefix + selectedPackageName;
+    selectedPackageLine.hidden = false;
+}
+
+
 function setLanguage(lang) {
     localStorage.setItem('preferredLang', lang);
 
@@ -210,6 +300,8 @@ function setLanguage(lang) {
         btnPl.classList.toggle('active', lang === 'pl');
         btnEn.classList.toggle('active', lang === 'en');
     }
+
+    if (typeof updateSelectedPackageLine === 'function') updateSelectedPackageLine();
 
     // Aktualizacja języka interaktywnych map
     const mapIframes = document.querySelectorAll('iframe.portfolio-map');
@@ -241,6 +333,25 @@ document.addEventListener('DOMContentLoaded', () => {
     if (btnEn) {
         btnEn.addEventListener('click', () => setLanguage('en'));
     }
+
+    // Wybór pakietu i przygotowanie wiadomości e-mail z tematem zapytania.
+    const contactEmail = document.getElementById('contact-email');
+
+    document.querySelectorAll('.package-btn').forEach(button => {
+        button.addEventListener('click', () => {
+            selectedPackageName = button.dataset.package || '';
+            updateSelectedPackageLine();
+
+            if (contactEmail && selectedPackageName) {
+                const lang = document.documentElement.lang === 'en' ? 'en' : 'pl';
+                const subject = `Genius Loci – ${selectedPackageName}`;
+                const body = lang === 'en'
+                    ? `Hello,\\n\\nI am interested in the ${selectedPackageName} package. Please contact me to discuss the scope and quote.\\n\\nBest regards,`
+                    : `Dzień dobry,\\n\\nInteresuje mnie pakiet ${selectedPackageName}. Proszę o kontakt w sprawie zakresu i wyceny.\\n\\nPozdrawiam,`;
+                contactEmail.href = `mailto:geniuslocids@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+            }
+        });
+    });
 
     // Aktualny rok w stopce
     const yearSpan = document.getElementById('year');
