@@ -37,12 +37,6 @@ const translations = {
         pkg4Item2: "Optymalizacja tras, punktów i lokalizacji",
         pkg4Item3: "Modelowanie wariantów i rekomendacje",
         pkg4Price: "od 1 200 zł",
-        pkg5Kicker: "Lokalizacja i routing",
-        pkg5Desc: "Analiza dostępności, lokalizacji i sieci transportowych wspierająca decyzje biznesowe i logistyczne.",
-        pkg5Item1: "Izochrony i obszary obsługi",
-        pkg5Item2: "Porównanie lokalizacji i dostępności",
-        pkg5Item3: "Routing i analiza sieciowa",
-        pkg5Price: "od 800 zł",
 
         heroSubtitle: "Specjalistyczny konsulting GIS",
         heroTitle: "Analizy przestrzenne GIS dla nieruchomości i biznesu",
@@ -128,7 +122,7 @@ const translations = {
         contactLinkedin: "Zobacz mój profil",
         contactGoogle: "Profil Firmowy",
 
-        footerRights: "Genius Loci - Analizy Przestrzenne. Wszelkie prawa zastrzeżone."
+        footerRights: "Genius Loci - Analizy Przestrzenne. Wszelkie prawa zastrzeżone.",
         liTitle: "Location Intelligence",
         liIntro: "Przekształcam dane lokalizacyjne i przestrzenne w praktyczne wnioski. Pomagam oceniać lokalizacje, rozumieć otoczenie, mierzyć dostępność i optymalizować decyzje.",
         liCap1Title: "Location & Market",
@@ -177,12 +171,6 @@ const translations = {
         pkg4Item2: "Route, facility, and location optimization",
         pkg4Item3: "Scenario modelling and recommendations",
         pkg4Price: "from PLN 1,200",
-        pkg5Kicker: "Location & Routing",
-        pkg5Desc: "Accessibility, location, and transport network analysis to support business and logistics decisions.",
-        pkg5Item1: "Isochrones and service areas",
-        pkg5Item2: "Location and accessibility comparison",
-        pkg5Item3: "Routing and network analysis",
-        pkg5Price: "from PLN 800",
 
         heroSubtitle: "Specialized GIS Consultancy",
         heroTitle: "GIS Spatial Analysis for Real Estate and Business",
@@ -268,6 +256,15 @@ const translations = {
         contactLinkedin: "View my profile",
         contactGoogle: "Business Profile",
 
+        liTitle: "Location Intelligence",
+        liIntro: "I turn location and spatial data into practical insights. I help assess locations, understand their surroundings, measure accessibility, and improve decision-making.",
+        liCap1Title: "Location & Market",
+        liCap1: "Location potential, surroundings, competition, and spatial context.",
+        liCap2Title: "Accessibility & Networks",
+        liCap2: "Accessibility, isochrones, routing, catchments, and network analysis.",
+        liCap3Title: "Spatial Data & Technology",
+        liCap3: "GIS, Python, and automation underpin Location Intelligence project delivery.",
+
         footerRights: "Genius Loci - Spatial Analytics. All rights reserved."
     }
 };
@@ -286,7 +283,7 @@ function updateSelectedPackageLine() {
 
 
 function setLanguage(lang) {
-    localStorage.setItem('preferredLang', lang);
+    // Język jest przypisany do adresu URL (/ lub /en/), nie do localStorage.
 
     // Aktualizacja języka dokumentu dla SEO i czytników ekranu
     document.documentElement.lang = lang;
@@ -326,21 +323,10 @@ function setLanguage(lang) {
 document.addEventListener('DOMContentLoaded', () => {
 
     // Domyślnie język polski
-    const savedLang = localStorage.getItem('preferredLang') || 'pl';
+    const pageLang = document.documentElement.lang === 'en' ? 'en' : 'pl';
+    setLanguage(pageLang);
 
-    setLanguage(savedLang);
-
-    // Przyciski zmiany języka
-    const btnPl = document.getElementById('btn-pl');
-    const btnEn = document.getElementById('btn-en');
-
-    if (btnPl) {
-        btnPl.addEventListener('click', () => setLanguage('pl'));
-    }
-
-    if (btnEn) {
-        btnEn.addEventListener('click', () => setLanguage('en'));
-    }
+    // Przełączanie języka odbywa się przez osobne strony / i /en/.
 
     // Wybór pakietu i przygotowanie wiadomości e-mail z tematem zapytania.
     const contactEmail = document.getElementById('contact-email');
@@ -368,11 +354,3 @@ document.addEventListener('DOMContentLoaded', () => {
         yearSpan.textContent = new Date().getFullYear();
     }
 })
-        liTitle: "Location Intelligence",
-        liIntro: "I turn location and spatial data into practical insights. I help assess locations, understand their surroundings, measure accessibility, and improve decision-making.",
-        liCap1Title: "Location & Market",
-        liCap1: "Location potential, surroundings, competition, and spatial context.",
-        liCap2Title: "Accessibility & Networks",
-        liCap2: "Accessibility, isochrones, routing, catchments, and network analysis.",
-        liCap3Title: "Spatial Data & Technology",
-        liCap3: "GIS, Python, and automation underpin Location Intelligence project delivery.",;
