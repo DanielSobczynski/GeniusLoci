@@ -324,7 +324,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Domyślnie język polski
     const pageLang = document.documentElement.lang === 'en' ? 'en' : 'pl';
-    setLanguage(pageLang);
+    // Both language pages already contain their localized HTML.
 
     // Przełączanie języka odbywa się przez osobne strony / i /en/.
 
@@ -340,8 +340,8 @@ document.addEventListener('DOMContentLoaded', () => {
                 const lang = document.documentElement.lang === 'en' ? 'en' : 'pl';
                 const subject = `Genius Loci – ${selectedPackageName}`;
                 const body = lang === 'en'
-                    ? `Hello,\\n\\nI am interested in the ${selectedPackageName} package. Please contact me to discuss the scope and quote.\\n\\nBest regards,`
-                    : `Dzień dobry,\\n\\nInteresuje mnie pakiet ${selectedPackageName}. Proszę o kontakt w sprawie zakresu i wyceny.\\n\\nPozdrawiam,`;
+                    ? `Hello,\n\nI am interested in the ${selectedPackageName} package. Please contact me to discuss the scope and quote.\n\nBest regards,`
+                    : `Dzień dobry,\n\nInteresuje mnie pakiet ${selectedPackageName}. Proszę o kontakt w sprawie zakresu i wyceny.\n\nPozdrawiam,`;
                 contactEmail.href = `mailto:geniuslocids@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
             }
         });

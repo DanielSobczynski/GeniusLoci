@@ -1,367 +1,311 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- SEO -->
-    <title>Location Intelligence | Real Estate &amp; Business | Genius Loci</title>
-    <meta name="description" content="Genius Loci – Location Intelligence consultancy for real estate, business and infrastructure. Site selection, spatial analysis, accessibility, network analysis and decision support.">
-    <link rel="canonical" href="https://danielsobczynski.github.io/GeniusLoci/en/">
-    <link rel="alternate" hreflang="pl" href="https://danielsobczynski.github.io/GeniusLoci/">
-    <link rel="alternate" hreflang="en" href="https://danielsobczynski.github.io/GeniusLoci/en/">
-    <link rel="alternate" hreflang="x-default" href="https://danielsobczynski.github.io/GeniusLoci/">
-
-    <!-- Google Search Console -->
-    <meta name="google-site-verification" content="ZsCrEOehFnZU1zxA1leEuqWq3y1N7Se_gf2u3YqV1os">
-
-    <!-- Open Graph -->
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Genius Loci">
-    <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Location Intelligence | Genius Loci">
-    <meta property="og:description" content="Location Intelligence for real estate and business – property assessment, site selection, accessibility, catchment analysis and spatial optimization.">
-    <meta property="og:url" content="https://danielsobczynski.github.io/GeniusLoci/en/">
-    <meta property="og:image" content="https://danielsobczynski.github.io/GeniusLoci/assets/og-image.jpg">
-    <meta property="og:image:alt" content="Genius Loci – analizy przestrzenne GIS">
-
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="assets/favicon.png">
-
-    <!-- Appearance -->
-    <meta name="theme-color" content="#F4F0E8">
-
-    <!-- Styles -->
-    <link rel="stylesheet" href="../css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-    <!-- Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Genius Loci",
-        "url": "https://danielsobczynski.github.io/GeniusLoci/",
-        "description": "Specjalistyczny konsulting GIS i analizy przestrzenne dla nieruchomości i biznesu.",
-        "areaServed": {
-            "@type": "Country",
-            "name": "Polska"
-        },
-        "serviceType": [
-            "Analizy przestrzenne GIS",
-            "Analiza działek",
-            "Analiza potencjału inwestycyjnego",
-            "Analiza lokalizacji",
-            "Mapy i wizualizacje przestrzenne",
-            "Automatyzacja GIS"
-        ],
-        "founder": {
-            "@type": "Person",
-            "name": "Daniel Sobczyński"
-        }
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<!-- SEO -->
+<title>Location Intelligence | Real Estate &amp; Business | Genius Loci</title>
+<meta content="Genius Loci – Location Intelligence consultancy for real estate, business and infrastructure. Site selection, spatial analysis, accessibility, network analysis and decision support." name="description"/>
+<link href="https://danielsobczynski.github.io/GeniusLoci/en/" rel="canonical"/>
+<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="pl" rel="alternate"/>
+<link href="https://danielsobczynski.github.io/GeniusLoci/en/" hreflang="en" rel="alternate"/>
+<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="x-default" rel="alternate"/>
+<!-- Google Search Console -->
+<meta content="ZsCrEOehFnZU1zxA1leEuqWq3y1N7Se_gf2u3YqV1os" name="google-site-verification"/>
+<!-- Open Graph -->
+<meta content="website" property="og:type"/>
+<meta content="Genius Loci" property="og:site_name"/>
+<meta content="en_US" property="og:locale"/>
+<meta content="Location Intelligence | Genius Loci" property="og:title"/>
+<meta content="Location Intelligence for real estate and business – property assessment, site selection, accessibility, catchment analysis and spatial optimization." property="og:description"/>
+<meta content="https://danielsobczynski.github.io/GeniusLoci/en/" property="og:url"/>
+<meta content="https://danielsobczynski.github.io/GeniusLoci/assets/og-image.jpg" property="og:image"/>
+<meta content="Genius Loci – spatial analytics" property="og:image:alt"/>
+<!-- Favicon -->
+<link href="../assets/favicon.png" rel="icon" type="image/png"/>
+<!-- Appearance -->
+<meta content="#F4F0E8" name="theme-color"/>
+<!-- Styles -->
+<link href="../css/style.css" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Structured Data -->
+<script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Genius Loci",
+    "url": "https://danielsobczynski.github.io/GeniusLoci/",
+    "description": "Specialized GIS consultancy and spatial analysis for real estate and business.",
+    "areaServed": {
+        "@type": "Country",
+        "name": "Poland"
+    },
+    "serviceType": [
+        "GIS spatial analysis",
+        "Property site analysis",
+        "Investment potential analysis",
+        "Location analysis",
+        "Maps and spatial visualization",
+        "GIS automation"
+    ],
+    "founder": {
+        "@type": "Person",
+        "name": "Daniel Sobczyński"
     }
-    </script>
-
+}</script>
 </head>
-
 <body>
-
-    <nav class="navbar">
-        <div class="container nav-container">
-            <a href="#home" class="logo-link">
-                <!-- Wykorzystanie Twojego logo w nawigacji -->
-                <img src="../assets/logo.png" alt="Genius Loci Logo" class="logo-img">
-                <span class="logo-text">Genius Loci</span>
-            </a>
-            <ul class="nav-links">
-                <li><a href="#uslugi" data-i18n="navServices">Usługi</a></li>
-                <li><a href="#pakiety" data-i18n="navPackages">Pakiety</a></li>
-                <li><a href="#dlaczego" data-i18n="navWhy">Dlaczego ja?</a></li>
-                <li><a href="#portfolio" data-i18n="navPortfolio">Portfolio</a></li>
-                <li><a href="#kontakt" data-i18n="navContact">Kontakt</a></li>
-            </ul>
-            <div class="lang-switch">
-                <a id="btn-pl" class="lang-btn" href="https://danielsobczynski.github.io/GeniusLoci/" lang="pl" hreflang="pl">PL</a>
-                <span>|</span>
-                <a id="btn-en" class="lang-btn active" href="https://danielsobczynski.github.io/GeniusLoci/en/" lang="en" hreflang="en">EN</a>
-            </div>
-        </div>
-    </nav>
-
-    <header class="hero" id="home">
-        <div class="container">
-            <p class="hero-subtitle" data-i18n="heroSubtitle">
-                Specjalistyczny konsulting GIS
-            </p>
-
-            <h1 data-i18n="heroTitle">
-                Analizy przestrzenne GIS dla nieruchomości i biznesu
-            </h1>
-
-            <p data-i18n="heroDesc">
-                Duch miejsca ukryty w danych. Analizy przestrzenne, wizualizacje,
-                modelowanie terenu i automatyzacja przetwarzania danych dla biznesu,
-                nauki i rynku nieruchomości.
-            </p>
-            <a href="#kontakt" class="btn" data-i18n="heroBtn">Porozmawiajmy o Twoim projekcie</a>
-        </div>
-    </header>
-
-    <section id="uslugi" class="services">
-        <div class="container">
-            <h2 class="section-title" data-i18n="sectionServicesTitle">Usługi analiz przestrzennych GIS</h2>
-            <div class="services-grid">
-
-                <!-- 1. Deweloperzy -->
-                <div class="service-card">
-                    <div class="card-icon">🏗️</div>
-                    <h3 data-i18n="cardDevTitle">Deweloperzy & Inwestorzy</h3>
-                    <p data-i18n="cardDevDesc">Analizy chłonności terenu, optymalizacja ukształtowania działki (LiDAR/NMT), ocena ograniczeń przestrzennych oraz weryfikacja zapisów MPZP.</p>
-                </div>
-
-                <!-- 2. OZE / PV -->
-                <div class="service-card">
-                    <div class="card-icon">☀️</div>
-                    <h3 data-i18n="cardOzeTitle">Inwestorzy OZE & Fotowoltaika</h3>
-                    <p data-i18n="cardOzeDesc">Analizy potencjału solarnego, badania widoczności i oddziaływania krajobrazowego, przesiewanie terenu (site screening) pod farmy PV oraz ocena stref ochronnych.</p>
-                </div>
-
-                <!-- 3. Nieruchomości -->
-                <div class="service-card">
-                    <div class="card-icon">🏠</div>
-                    <h3 data-i18n="cardRETitle">Rynek Nieruchomości</h3>
-                    <p data-i18n="cardREDesc">Raporty atrakcyjności działek, mapy izochron (czasów dojazdu), uzbrojenia terenu i dostępności infrastruktury ułatwiające obrót nieruchomościami.</p>
-                </div>
-
-                <!-- 4. Nauka i Archeologia -->
-                <div class="service-card">
-                    <div class="card-icon">🏛️</div>
-                    <h3 data-i18n="cardSciTitle">Nauka & Archeologia</h3>
-                    <p data-i18n="cardSciDesc">Zaawansowane przetwarzanie danych przestrzennych, cyfrowe modele terenu, detekcja mikrorzeźby oraz identyfikacja obiektów z danych LiDAR do publikacji.</p>
-                </div>
-
-                <!-- 5. Automatyzacja B2B -->
-                <div class="service-card">
-                    <div class="card-icon">💼</div>
-                    <h3 data-i18n="cardB2BTitle">Biznes & Automatyzacja (B2B)</h3>
-                    <p data-i18n="cardB2BDesc">Automatyzacja powtarzalnych procesów GIS w Python/ArcPy, tworzenie narzędzi FME oraz dedykowanych aplikacji na platformach ESRI.</p>
-                </div>
-
-                <!-- 6. Ochrona Środowiska & ESG -->
-                <div class="service-card">
-                    <div class="card-icon">🌿</div>
-                    <h3 data-i18n="cardEsgTitle">Ochrona Środowiska & ESG</h3>
-                    <p data-i18n="cardEsgDesc">Analizy ryzyka powodziowego i suszowego, wyznaczanie stref retencji, analiza miejskich wysp ciepła oraz ocena ryzyk klimatycznych na potrzeby raportowania ESG.</p>
-                </div>
-
-                <!-- 7. Geomarketing & Analizy Rynkowe -->
-                <div class="service-card">
-                    <div class="card-icon">🎯</div>
-                    <h3 data-i18n="cardGeoTitle">Geomarketing & Analizy Rynkowe</h3>
-                    <p data-i18n="cardGeoDesc">Wyznaczanie stref ciążenia (Catchment Area), analizy demograficzne i przestrzenne nasycenia rynku, wspierające wybór optymalnych lokalizacji dla handlu i usług.</p>
-                </div>
-
-                <!-- 8. Routing & Logistyka -->
-                <div class="service-card">
-                    <div class="card-icon">🚚</div>
-                    <h3 data-i18n="cardRoutingTitle">Routing & Analizy Sieciowe</h3>
-                    <p data-i18n="cardRoutingDesc">Optymalizacja tras dostaw (VRP), modelowanie kosztów transportu, wyznaczanie stref obsługi (Service Areas) oraz analizy dostępności komunikacyjnej dla łańcuchów dostaw.</p>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-
-
-<section id="pakiety" class="packages">
-        <div class="container">
-            <h2 class="section-title" data-i18n="packagesTitle">Location Intelligence – usługi i pakiety</h2>
-            <p class="section-subtitle" data-i18n="packagesIntro">Analizy lokalizacji, dostępności, potencjału i sieci przestrzennych wspierające decyzje inwestycyjne i biznesowe.</p>
-
-            <div class="packages-grid">
-<article class="package-card"><div class="package-icon">🏡</div><p class="package-kicker" data-i18n="pkg1Kicker">Nieruchomości i inwestycje</p><h3>Property &amp; Site Intelligence</h3><p data-i18n="pkg1Desc">Analiza działki, nieruchomości lub otoczenia inwestycji, by zrozumieć potencjał lokalizacji i kluczowe uwarunkowania przestrzenne.</p><ul><li data-i18n="pkg1Item1">Otoczenie, infrastruktura i dostępność</li><li data-i18n="pkg1Item2">Ograniczenia, ryzyka i kontekst planistyczny</li><li data-i18n="pkg1Item3">Mapa analityczna i raport z wnioskami</li></ul><p class="package-price" data-i18n="pkg1Price">od 500 zł</p><a class="package-btn" href="#kontakt" data-package="Property &amp; Site Intelligence" data-i18n="packageCta">Zapytaj o wycenę</a></article>
-<article class="package-card"><div class="package-icon">🚶</div><p class="package-kicker" data-i18n="pkg3Kicker">Dostępność i zasięg</p><h3>Accessibility &amp; Catchment Analysis</h3><p data-i18n="pkg3Desc">Analiza dostępności usług, obszarów oddziaływania i potencjalnego rynku w kontekście czasu i odległości podróży.</p><ul><li data-i18n="pkg3Item1">Izochrony i obszary obsługi</li><li data-i18n="pkg3Item2">Dostępność piesza, samochodowa lub transportowa</li><li data-i18n="pkg3Item3">Analiza zasięgu klientów, usług i konkurencji</li></ul><p class="package-price" data-i18n="pkg3Price">od 800 zł</p><a class="package-btn" href="#kontakt" data-package="Accessibility &amp; Catchment Analysis" data-i18n="packageCta">Zapytaj o wycenę</a></article>
-<article class="package-card"><div class="package-icon">📍</div><p class="package-kicker" data-i18n="pkg2Kicker">Dobór lokalizacji</p><h3>Location Suitability Analysis</h3><p data-i18n="pkg2Desc">Ocena i porównanie lokalizacji na podstawie kryteriów, danych przestrzennych, ograniczeń i priorytetów klienta.</p><ul><li data-i18n="pkg2Item1">Dobór kryteriów i analiza wielokryterialna</li><li data-i18n="pkg2Item2">Identyfikacja obszarów odpowiednich i wykluczonych</li><li data-i18n="pkg2Item3">Ranking lub porównanie wariantów</li></ul><p class="package-price" data-i18n="pkg2Price">od 1 000 zł</p><a class="package-btn" href="#kontakt" data-package="Location Suitability Analysis" data-i18n="packageCta">Zapytaj o wycenę</a></article>
-<article class="package-card"><div class="package-icon">🛣️</div><p class="package-kicker" data-i18n="pkg4Kicker">Sieci i optymalizacja</p><h3>Network &amp; Spatial Optimization</h3><p data-i18n="pkg4Desc">Analiza sieci i przestrzeni wspierająca logistykę, planowanie tras i rozmieszczenie zasobów.</p><ul><li data-i18n="pkg4Item1">Routing i analiza sieci transportowych</li><li data-i18n="pkg4Item2">Optymalizacja tras, punktów i lokalizacji</li><li data-i18n="pkg4Item3">Modelowanie wariantów i rekomendacje</li></ul><p class="package-price" data-i18n="pkg4Price">od 1 200 zł</p><a class="package-btn" href="#kontakt" data-package="Network &amp; Spatial Optimization" data-i18n="packageCta">Zapytaj o wycenę</a></article></div>
+<nav class="navbar">
+<div class="container nav-container">
+<a class="logo-link" href="#home">
+<!-- Wykorzystanie Twojego logo w nawigacji -->
+<img alt="Genius Loci Logo" class="logo-img" src="../assets/logo.png"/>
+<span class="logo-text">Genius Loci</span>
+</a>
+<ul class="nav-links">
+<li><a data-i18n="navServices" href="#uslugi">Services</a></li>
+<li><a data-i18n="navPackages" href="#pakiety">Packages</a></li>
+<li><a data-i18n="navWhy" href="#dlaczego">Why Me?</a></li>
+<li><a data-i18n="navPortfolio" href="#portfolio">Portfolio</a></li>
+<li><a data-i18n="navContact" href="#kontakt">Contact</a></li>
+</ul>
+<div class="lang-switch">
+<a class="lang-btn" href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="pl" id="btn-pl" lang="pl">PL</a>
+<span>|</span>
+<a class="lang-btn active" href="https://danielsobczynski.github.io/GeniusLoci/en/" hreflang="en" id="btn-en" lang="en">EN</a>
+</div>
+</div>
+</nav>
+<header class="hero" id="home">
+<div class="container">
+<p class="hero-subtitle" data-i18n="heroSubtitle">Specialized GIS Consultancy</p>
+<h1 data-i18n="heroTitle">GIS Spatial Analysis for Real Estate and Business</h1>
+<p data-i18n="heroDesc">The spirit of a place revealed through data. Spatial analysis, visualization, terrain modeling, and data processing automation for business, research, and real estate.</p>
+<a class="btn" data-i18n="heroBtn" href="#kontakt">Let's discuss your project</a>
+</div>
+</header>
+<section class="services" id="uslugi">
+<div class="container">
+<h2 class="section-title" data-i18n="sectionServicesTitle">GIS Spatial Analysis Services</h2>
+<div class="services-grid">
+<!-- 1. Deweloperzy -->
+<div class="service-card">
+<div class="card-icon">🏗️</div>
+<h3 data-i18n="cardDevTitle">GIS Analysis for Developers &amp; Investors</h3>
+<p data-i18n="cardDevDesc">Site capacity analysis, terrain optimization based on LiDAR/DEM data, spatial constraint evaluation, and zoning plan verification.</p>
+</div>
+<!-- 2. OZE / PV -->
+<div class="service-card">
+<div class="card-icon">☀️</div>
+<h3 data-i18n="cardOzeTitle">GIS Analysis for Renewable Energy &amp; Solar PV</h3>
+<p data-i18n="cardOzeDesc">Solar potential assessment, visibility and landscape impact analysis, PV site screening, and environmental constraint mapping.</p>
+</div>
+<!-- 3. Nieruchomości -->
+<div class="service-card">
+<div class="card-icon">🏠</div>
+<h3 data-i18n="cardRETitle">GIS Analysis for Real Estate</h3>
+<p data-i18n="cardREDesc">Property attractiveness reports, isochrone travel-time mapping, utility availability, and infrastructure analysis to support real estate transactions.</p>
+</div>
+<!-- 4. Nauka i Archeologia -->
+<div class="service-card">
+<div class="card-icon">🏛️</div>
+<h3 data-i18n="cardSciTitle">GIS for Science &amp; Archaeology</h3>
+<p data-i18n="cardSciDesc">Advanced spatial data processing, digital elevation models, micro-relief detection, and LiDAR-based feature identification for research and publications.</p>
+</div>
+<!-- 5. Automatyzacja B2B -->
+<div class="service-card">
+<div class="card-icon">💼</div>
+<h3 data-i18n="cardB2BTitle">Business &amp; GIS Automation</h3>
+<p data-i18n="cardB2BDesc">Automation of repetitive GIS workflows in Python/ArcPy, FME tools, and custom spatial application development on ESRI platforms.</p>
+</div>
+<!-- 6. Ochrona Środowiska & ESG -->
+<div class="service-card">
+<div class="card-icon">🌿</div>
+<h3 data-i18n="cardEsgTitle">Environment &amp; ESG Analytics</h3>
+<p data-i18n="cardEsgDesc">Flood and drought risk analysis, retention zone mapping, urban heat island assessment, and climate risk evaluation for ESG reporting.</p>
+</div>
+<!-- 7. Geomarketing & Analizy Rynkowe -->
+<div class="service-card">
+<div class="card-icon">🎯</div>
+<h3 data-i18n="cardGeoTitle">Geomarketing &amp; Market Analysis</h3>
+<p data-i18n="cardGeoDesc">Catchment area delineation, spatial demographic analysis, and market saturation assessment to support retail and service location planning.</p>
+</div>
+<!-- 8. Routing & Logistyka -->
+<div class="service-card">
+<div class="card-icon">🚚</div>
+<h3 data-i18n="cardRoutingTitle">Routing &amp; Network Analysis</h3>
+<p data-i18n="cardRoutingDesc">Delivery route optimization (VRP), transportation cost modeling, service area generation, and accessibility analysis for supply chains.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="packages" id="pakiety">
+<div class="container">
+<h2 class="section-title" data-i18n="packagesTitle">Location Intelligence – services &amp; packages</h2>
+<p class="section-subtitle" data-i18n="packagesIntro">Location, accessibility, suitability, and spatial network analysis to support investment and business decisions.</p>
+<div class="packages-grid">
+<article class="package-card"><div class="package-icon">🏡</div><p class="package-kicker" data-i18n="pkg1Kicker">Real Estate &amp; Investment</p><h3>Property &amp; Site Intelligence</h3><p data-i18n="pkg1Desc">Assess a plot, property, or investment surroundings to understand location potential and key spatial factors.</p><ul><li data-i18n="pkg1Item1">Surroundings, infrastructure, and accessibility</li><li data-i18n="pkg1Item2">Constraints, risks, and planning context</li><li data-i18n="pkg1Item3">Analytical map and findings report</li></ul><p class="package-price" data-i18n="pkg1Price">from PLN 500</p><a class="package-btn" data-i18n="packageCta" data-package="Property &amp; Site Intelligence" href="#kontakt">Request a quote</a></article>
+<article class="package-card"><div class="package-icon">🚶</div><p class="package-kicker" data-i18n="pkg3Kicker">Accessibility &amp; Catchments</p><h3>Accessibility &amp; Catchment Analysis</h3><p data-i18n="pkg3Desc">Assess service accessibility, catchment areas, and market reach based on travel time and distance.</p><ul><li data-i18n="pkg3Item1">Isochrones and service areas</li><li data-i18n="pkg3Item2">Walking, driving, or transit accessibility</li><li data-i18n="pkg3Item3">Customer, service, and competitor catchments</li></ul><p class="package-price" data-i18n="pkg3Price">from PLN 800</p><a class="package-btn" data-i18n="packageCta" data-package="Accessibility &amp; Catchment Analysis" href="#kontakt">Request a quote</a></article>
+<article class="package-card"><div class="package-icon">📍</div><p class="package-kicker" data-i18n="pkg2Kicker">Site Selection</p><h3>Location Suitability Analysis</h3><p data-i18n="pkg2Desc">Assess and compare locations based on criteria, spatial data, constraints, and client priorities.</p><ul><li data-i18n="pkg2Item1">Criteria definition and multi-criteria analysis</li><li data-i18n="pkg2Item2">Identifying suitable and excluded areas</li><li data-i18n="pkg2Item3">Ranking or comparing alternatives</li></ul><p class="package-price" data-i18n="pkg2Price">from PLN 1,000</p><a class="package-btn" data-i18n="packageCta" data-package="Location Suitability Analysis" href="#kontakt">Request a quote</a></article>
+<article class="package-card"><div class="package-icon">🛣️</div><p class="package-kicker" data-i18n="pkg4Kicker">Networks &amp; Optimization</p><h3>Network &amp; Spatial Optimization</h3><p data-i18n="pkg4Desc">Network and spatial analysis for logistics, route planning, and resource allocation.</p><ul><li data-i18n="pkg4Item1">Routing and transport network analysis</li><li data-i18n="pkg4Item2">Route, facility, and location optimization</li><li data-i18n="pkg4Item3">Scenario modelling and recommendations</li></ul><p class="package-price" data-i18n="pkg4Price">from PLN 1,200</p><a class="package-btn" data-i18n="packageCta" data-package="Network &amp; Spatial Optimization" href="#kontakt">Request a quote</a></article></div>
 <div class="packages-note">
-                <strong data-i18n="packagesNoteTitle">Nie wiesz, który pakiet wybrać?</strong>
-                <p data-i18n="packagesNoteText">Opisz problem i oczekiwany rezultat — dobiorę odpowiedni zakres. Podane kwoty są orientacyjne; ostateczna cena i termin są potwierdzane po ocenie danych, obszaru i złożoności zadania.</p>
-                <p data-i18n="packagesLegal">Spatial Property Check ma charakter informacyjny i nie zastępuje opinii prawnej, urbanistycznej ani pełnego due diligence nieruchomości.</p>
-            </div>
-        </div>
-    </section>
-
-
-    <section id="dlaczego" class="why-us">
-        <div class="container">
-            <h2 class="section-title" data-i18n="sectionWhyTitle">Dlaczego Genius Loci?</h2>
-            <p class="section-subtitle" data-i18n="whySubtitle">Co wyróżnia moje podejście do tworzenia map i analiz przestrzennych.</p>
-            
-            <div class="why-grid">
-                <!-- Karta 1 -->
-                <div class="why-card">
-                    <div class="why-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-                    </div>
-                    <h3 data-i18n="why1Title">Specjalistyczna wiedza GIS</h3>
-                    <p data-i18n="why1Desc">Analizy przestrzenne, modelowanie terenu, dane LiDAR, analizy sieciowe i automatyzacja procesów GIS.</p>
-                </div>
-
-                <!-- Karta 2 -->
-                <div class="why-card">
-                    <div class="why-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
-                    </div>
-                    <h3 data-i18n="why2Title">Indywidualne podejście</h3>
-                    <p data-i18n="why2Desc">Każdy projekt traktuję unikalnie, dostosowując rozwiązania do specyficznych potrzeb i celów klienta.</p>
-                </div>
-
-                <!-- Karta 3 -->
-                <div class="why-card">
-                    <div class="why-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/></svg>
-                    </div>
-                    <h3 data-i18n="why3Title">Dbałość o estetykę</h3>
-                    <p data-i18n="why3Desc">Łączę precyzję inżynieryjną z nowoczesnym kartograficznym designem i czytelnością danych.</p>
-                </div>
-
-                <!-- Karta 4 -->
-                <div class="why-card">
-                    <div class="why-icon">
-                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                    </div>
-                    <h3 data-i18n="why4Title">Terminowość i jakość</h3>
-                    <p data-i18n="why4Desc">Gwarantuję sprawną komunikację, terminowe dostarczanie wyników i przejrzyste zasady współpracy.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- SEKCJA: JAK WYGLĄDA WSPÓŁPRACA -->
-    <section id="proces" class="process process-dark">
-        <div class="container">
-            <h2 class="section-title" data-i18n="sectionProcessTitle">Jak wygląda współpraca?</h2>
-            <p class="section-subtitle" data-i18n="processSubtitle">Od określenia problemu do gotowego wyniku analizy.</p>
-
-            <div class="process-timeline">
-                <!-- Krok 1 -->
-                <div class="process-step-card">
-                    <div class="step-badge">01</div>
-                    <h3 data-i18n="process1Title">Określenie problemu</h3>
-                    <p data-i18n="process1Desc">Ustalamy cel projektu, zakres analizy oraz oczekiwany rezultat.</p>
-                </div>
-
-                <!-- Krok 2 -->
-                <div class="process-step-card">
-                    <div class="step-badge">02</div>
-                    <h3 data-i18n="process2Title">Dane i metodologia</h3>
-                    <p data-i18n="process2Desc">Dobieram odpowiednie dane przestrzenne oraz metody analizy.</p>
-                </div>
-
-                <!-- Krok 3 -->
-                <div class="process-step-card">
-                    <div class="step-badge">03</div>
-                    <h3 data-i18n="process3Title">Analiza GIS</h3>
-                    <p data-i18n="process3Desc">Wykonuję analizę, modelowanie przestrzenne lub automatyzację procesu.</p>
-                </div>
-
-                <!-- Krok 4 -->
-                <div class="process-step-card">
-                    <div class="step-badge">04</div>
-                    <h3 data-i18n="process4Title">Wynik i rekomendacje</h3>
-                    <p data-i18n="process4Desc">Otrzymujesz mapę, raport, aplikację lub inne rozwiązanie dopasowane do projektu.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-    
-    <section id="portfolio" class="portfolio">
-            <div class="container">
-                <h2 data-i18n="sectionPortfolioTitle">Przykładowe analizy przestrzenne GIS</h2>
-                <p class="section-subtitle" data-i18n="portfolioSubtitle">Przykładowe realizacje przestrzenne. Przesuwaj i powiększaj mapy, aby przetestować warstwy.</p>
-                
-                <div class="map-grid">
-                    <!-- 1. Analiza potencjału działki -->
-                    <div class="map-card">
-                        <div class="map-container">
-                            <iframe class="portfolio-map" src="../maps/dzialka/mapa1.html?lang=en" title="Analiza potencjału działki" width="100%" height="380" frameborder="0" allowfullscreen></iframe>
-                        </div>
-                        <div class="map-info">
-                            <h3 data-i18n="port1Title">Analiza zagrożeń dla działki</h3>
-                            <p data-i18n="port1Desc">Ocena odległości do infrastruktury, uzbrojenia terenu oraz analiza zagrożeń (strefy zalewowe, osuwiskowe).</p>
-                        </div>
-                    </div>
-
-                    <!-- 2. Analiza widoczności farmy PV -->
-                    <div class="map-card">
-                        <div class="map-container">
-                            <iframe class="portfolio-map" src="../maps/viewshed-pv/mapa2.html?lang=en" title="Analiza widoczności OZE" width="100%" height="380" frameborder="0" allowfullscreen></iframe>
-                        </div>
-                        <div class="map-info">
-                            <h3 data-i18n="port2Title">Analiza widoczności dla OZE</h3>
-                            <p data-i18n="port2Desc">Modelowanie oddziaływania krajobrazowego i widoczności projektowanej farmy fotowoltaicznej z otaczających terenów.</p>
-                        </div>
-                    </div>
-
-                    <!-- 3. Mapa izochron -->
-                    <div class="map-card">
-                        <div class="map-container">
-                            <iframe class="portfolio-map" src="../maps/izochrony/mapa3.html?lang=en" title="Mapa izochron czasów dojazdu" width="100%" height="380" frameborder="0" allowfullscreen></iframe>
-                        </div>
-                        <div class="map-info">
-                            <h3 data-i18n="port3Title">Mapa izochron – Dostępność czasowa</h3>
-                            <p data-i18n="port3Desc">Analiza stref czasu dojazdu (samochodem, pieszo, transportem publicznym) z wybranej nieruchomości.</p>
-                        </div>
-                    </div>
-
-                    <!-- 4. Serwis routingowy dla nauki -->
-                    <div class="map-card">
-                        <div class="map-container">
-                            <iframe class="portfolio-map" src="../maps/routing/mapa4.html?lang=en" title="Serwis routingowy" width="100%" height="380" frameborder="0" allowfullscreen></iframe>
-                        </div>
-                        <div class="map-info">
-                            <h3 data-i18n="port4Title">Routing dla danych badawczych</h3>
-                            <p data-i18n="port4Desc">Zaawansowana analiza sieciowa i optymalizacja tras dla projektów naukowych, historycznych oraz logistycznych.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-    <!-- Sekcja: Kontakt -->
-    <section id="kontakt" class="contact">
-        <div class="container">
-            <h2 class="section-title" data-i18n="sectionContactTitle">Skontaktuj się ze mną</h2>
-            <p class="contact-subtitle" data-i18n="contactSubtitle">Szukasz wsparcia przy analizie przestrzennej lub automatyzacji procesów GIS?</p>
-            <p id="selected-package" class="selected-package" hidden aria-live="polite"></p>
-            
-            <div class="contact-info">
-                <div class="contact-item">
-                    <span class="icon">📧</span>
-                    <span class="label">Email:</span>
-                    <a id="contact-email" href="mailto:geniuslocids@gmail.com">geniuslocids@gmail.com</a>
-                </div>
-                <div class="contact-item">
-                    <span class="icon">💼</span>
-                    <span class="label">LinkedIn:</span>
-                    <a href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/" target="_blank" data-i18n="contactLinkedin">Zobacz mój profil</a>
-                </div>
-                <div class="contact-item">
-                    <span class="icon">📍</span>
-                    <span class="label">Google:</span>
-                    <a href="https://share.google/nWn5eW4aRGr3lkeRw" target="_blank" data-i18n="contactGoogle">Profil Firmowy</a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <footer>
-        <div class="container">
-            <p>&copy; <span id="year"></span> <span data-i18n="footerRights">Genius Loci - Analizy Przestrzenne. Wszelkie prawa zastrzeżone.</span></p>
-        </div>
-    </footer>
-
-    <script src="../js/script.js"></script>
+<strong data-i18n="packagesNoteTitle">Need an analysis tailored to a specific challenge?</strong>
+<p data-i18n="packagesNoteText">I tailor scope, input data, methods, and deliverables to your project objectives. Prices are indicative; the final quote and timeline depend on data availability, scale, and analytical complexity.</p>
+<p data-i18n="packagesLegal">Analyses support decision-making and do not replace specialist legal, planning, financial, or technical advice where required.</p>
+</div>
+</div>
+</section>
+<section class="why-us" id="dlaczego">
+<div class="container">
+<h2 class="section-title" data-i18n="sectionWhyTitle">Why Genius Loci?</h2>
+<p class="section-subtitle" data-i18n="whySubtitle">I combine geographic knowledge, spatial data analysis, and GIS technologies to turn complex data into useful information.</p>
+<div class="why-grid">
+<!-- Karta 1 -->
+<div class="why-card">
+<div class="why-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
+</div>
+<h3 data-i18n="why1Title">Specialized GIS Expertise</h3>
+<p data-i18n="why1Desc">Spatial analysis, terrain modeling, LiDAR data, network analysis, and GIS workflow automation.</p>
+</div>
+<!-- Karta 2 -->
+<div class="why-card">
+<div class="why-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
+</div>
+<h3 data-i18n="why2Title">Project Experience</h3>
+<p data-i18n="why2Desc">Experience working with real-world spatial data and projects requiring accuracy, repeatability, and quality control.</p>
+</div>
+<!-- Karta 3 -->
+<div class="why-card">
+<div class="why-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>
+</div>
+<h3 data-i18n="why3Title">Technology &amp; Automation</h3>
+<p data-i18n="why3Desc">Python, ArcGIS, FME, and geospatial tools for automating repetitive tasks and building dedicated solutions.</p>
+</div>
+<!-- Karta 4 -->
+<div class="why-card">
+<div class="why-icon">
+<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+</div>
+<h3 data-i18n="why4Title">Data That Supports Decisions</h3>
+<p data-i18n="why4Desc">The goal is not simply to create a map, but to provide information that helps assess a location, risk, or project potential.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- SEKCJA: JAK WYGLĄDA WSPÓŁPRACA -->
+<section class="process process-dark" id="proces">
+<div class="container">
+<h2 class="section-title" data-i18n="sectionProcessTitle">How Does the Process Work?</h2>
+<p class="section-subtitle" data-i18n="processSubtitle">From defining the problem to delivering the final analysis.</p>
+<div class="process-timeline">
+<!-- Krok 1 -->
+<div class="process-step-card">
+<div class="step-badge">01</div>
+<h3 data-i18n="process1Title">Define the Problem</h3>
+<p data-i18n="process1Desc">We establish the project objective, analysis scope, and expected outcome.</p>
+</div>
+<!-- Krok 2 -->
+<div class="process-step-card">
+<div class="step-badge">02</div>
+<h3 data-i18n="process2Title">Data &amp; Methodology</h3>
+<p data-i18n="process2Desc">I select the appropriate spatial data and analytical methods.</p>
+</div>
+<!-- Krok 3 -->
+<div class="process-step-card">
+<div class="step-badge">03</div>
+<h3 data-i18n="process3Title">GIS Analysis</h3>
+<p data-i18n="process3Desc">I perform the analysis, spatial modeling, or process automation.</p>
+</div>
+<!-- Krok 4 -->
+<div class="process-step-card">
+<div class="step-badge">04</div>
+<h3 data-i18n="process4Title">Results &amp; Recommendations</h3>
+<p data-i18n="process4Desc">You receive a map, report, application, or other solution tailored to the project.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="portfolio" id="portfolio">
+<div class="container">
+<h2 data-i18n="sectionPortfolioTitle">GIS Spatial Analysis Portfolio</h2>
+<p class="section-subtitle" data-i18n="portfolioSubtitle">Interactive projects demonstrating spatial analysis, terrain modeling, accessibility analysis, and network analysis.</p>
+<div class="map-grid">
+<!-- 1. Analiza potencjału działki -->
+<div class="map-card">
+<div class="map-container">
+<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/dzialka/mapa1.html?lang=en" title="Site potential analysis" width="100%"></iframe>
+</div>
+<div class="map-info">
+<h3 data-i18n="port1Title">Site Potential &amp; Hazard Analysis</h3>
+<p data-i18n="port1Desc">Distance assessment to infrastructure and utilities, including flood and landslide risk zone analysis.</p>
+</div>
+</div>
+<!-- 2. Analiza widoczności farmy PV -->
+<div class="map-card">
+<div class="map-container">
+<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/viewshed-pv/mapa2.html?lang=en" title="Renewable energy viewshed analysis" width="100%"></iframe>
+</div>
+<div class="map-info">
+<h3 data-i18n="port2Title">Viewshed Analysis for Renewable Energy</h3>
+<p data-i18n="port2Desc">Landscape impact modeling and visibility assessment for proposed photovoltaic installations.</p>
+</div>
+</div>
+<!-- 3. Mapa izochron -->
+<div class="map-card">
+<div class="map-container">
+<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/izochrony/mapa3.html?lang=en" title="Travel-time isochrone map" width="100%"></iframe>
+</div>
+<div class="map-info">
+<h3 data-i18n="port3Title">Isochrone Map – Accessibility &amp; Travel Time</h3>
+<p data-i18n="port3Desc">Travel time zone analysis by car, walking, and public transport from a selected property.</p>
+</div>
+</div>
+<!-- 4. Serwis routingowy dla nauki -->
+<div class="map-card">
+<div class="map-container">
+<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/routing/mapa4.html?lang=en" title="Routing service" width="100%"></iframe>
+</div>
+<div class="map-info">
+<h3 data-i18n="port4Title">Routing Service for Research Data</h3>
+<p data-i18n="port4Desc">Advanced network analysis and route optimization for academic, historical, and logistics projects.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Sekcja: Kontakt -->
+<section class="contact" id="kontakt">
+<div class="container">
+<h2 class="section-title" data-i18n="sectionContactTitle">Get in Touch</h2>
+<p class="contact-subtitle" data-i18n="contactSubtitle">Looking for spatial analysis support or GIS process automation?</p>
+<p aria-live="polite" class="selected-package" hidden="" id="selected-package"></p>
+<div class="contact-info">
+<div class="contact-item">
+<span class="icon">📧</span>
+<span class="label">Email:</span>
+<a href="mailto:geniuslocids@gmail.com" id="contact-email">geniuslocids@gmail.com</a>
+</div>
+<div class="contact-item">
+<span class="icon">💼</span>
+<span class="label">LinkedIn:</span>
+<a data-i18n="contactLinkedin" href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/" target="_blank">View my profile</a>
+</div>
+<div class="contact-item">
+<span class="icon">📍</span>
+<span class="label">Google:</span>
+<a data-i18n="contactGoogle" href="https://share.google/nWn5eW4aRGr3lkeRw" target="_blank">Business Profile</a>
+</div>
+</div>
+</div>
+</section>
+<footer>
+<div class="container">
+<p>© <span id="year"></span> <span data-i18n="footerRights">Genius Loci - Spatial Analytics. All rights reserved.</span></p>
+</div>
+</footer>
+<script src="../js/script.js"></script>
 </body>
 </html>
