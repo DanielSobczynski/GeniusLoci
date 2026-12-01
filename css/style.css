@@ -791,3 +791,11 @@ footer p {
         padding: 18px 19px;
     }
 }
+
+/* Location Intelligence positioning */
+.li-intro { background: var(--white); }
+.li-intro .section-subtitle { max-width: 900px; margin: 0 auto 34px; }
+.li-capabilities { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:20px; }
+.li-capabilities>div { padding:22px; background:rgba(220,212,199,.22); border:1px solid var(--border-color); border-radius:10px; }
+.li-capabilities strong { color:var(--primary-color); display:block; margin-bottom:10px; }
+.li-capabilities p { color:var(--text-color); line-height:1.6; margin:0; }
