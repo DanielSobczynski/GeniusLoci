@@ -52,6 +52,7 @@
         }
     }
     </script>
+<link href="css/georoute.css" rel="stylesheet">
 </head>
 <body>
 <nav class="navbar">
@@ -62,6 +63,7 @@
 <span class="logo-text">Genius Loci</span>
 </a>
 <ul class="nav-links">
+<li><a class="nav-georoute" href="georoute-intelligence/">GeoRoute Intelligence</a></li>
 <li><a data-i18n="navServices" href="#uslugi">Usługi</a></li>
 <li><a data-i18n="navPackages" href="#pakiety">Pakiety</a></li>
 <li><a data-i18n="navWhy" href="#dlaczego">Dlaczego ja?</a></li>
@@ -69,9 +71,9 @@
 <li><a data-i18n="navContact" href="#kontakt">Kontakt</a></li>
 </ul>
 <div class="lang-switch">
-<a class="lang-btn active" href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="pl" id="btn-pl" lang="pl">PL</a>
+<a class="lang-btn active" href="./" hreflang="pl" id="btn-pl" lang="pl">PL</a>
 <span>|</span>
-<a class="lang-btn" href="https://danielsobczynski.github.io/GeniusLoci/en/" hreflang="en" id="btn-en" lang="en">EN</a>
+<a class="lang-btn" href="en/" hreflang="en" id="btn-en" lang="en">EN</a>
 </div>
 </div>
 </nav>
@@ -81,8 +83,23 @@
 <h1 data-i18n="heroTitle">Analizy przestrzenne GIS dla nieruchomości i biznesu</h1>
 <p data-i18n="heroDesc">Duch miejsca ukryty w danych. Analizy przestrzenne, wizualizacje, modelowanie terenu i automatyzacja przetwarzania danych dla biznesu, nauki i rynku nieruchomości.</p>
 <a class="btn" data-i18n="heroBtn" href="#kontakt">Porozmawiajmy o Twoim projekcie</a>
+<a class="btn gr-hero-link" href="#georoute">Poznaj GeoRoute Intelligence</a>
 </div>
 </header>
+<section class="gr-showcase" id="georoute" aria-labelledby="gr-home-title">
+<div class="container">
+<div class="gr-showcase-panel">
+<div class="gr-showcase-text">
+<p class="gr-project-kicker">Autorski projekt inżynierski · Location Intelligence</p>
+<h2 id="gr-home-title">GeoRoute Intelligence</h2>
+<p class="gr-showcase-tagline">Porównuj lokalizacje. Poznaj dostępność. Podejmuj decyzje w oparciu o dane.</p>
+<p>Działający prototyp WebGIS do porównywania lokalizacji biznesowych na podstawie czasów dojazdu po sieci drogowej, potencjału demograficznego i konkurencji. Zbudowany i testowany na danych Krakowa i okolic.</p>
+<div class="gr-actions"><a class="gr-button gr-button-light" href="georoute-intelligence/#demo">Wypróbuj interaktywne demo <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="georoute-intelligence/">Poznaj projekt</a></div>
+<p class="gr-tech-line">Python · NetworkX · PostGIS · FastAPI · Leaflet</p>
+</div>
+<figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Poznaj projekt"><img src="assets/georoute/assessment.webp" alt="Zrzut aplikacji z mapą, obszarami dostępności i rankingiem lokalizacji" width="2048" height="1150" decoding="async"></a><figcaption>Rzeczywisty zrzut WebGIS · inne współrzędne niż w demo · mapa © OpenStreetMap contributors</figcaption></figure>
+<dl class="gr-metrics"><div><dt>Krawędzi sieci drogowej</dt><dd>47 886</dd></div><div><dt>Mieszkańców w obszarze analizy</dt><dd>1,16 mln</dd></div><div><dt>Rozdzielczość siatki ludności</dt><dd>125 m</dd></div></dl>
+</div></div></section>
 <section class="services" id="uslugi">
 <div class="container">
 <h2 class="section-title" data-i18n="sectionServicesTitle">Usługi analiz przestrzennych GIS</h2>
@@ -231,10 +248,6 @@
 <div class="container">
 <h2 data-i18n="sectionPortfolioTitle">Przykładowe analizy przestrzenne GIS</h2>
 <p class="section-subtitle" data-i18n="portfolioSubtitle">Interaktywne realizacje pokazujące możliwości analiz przestrzennych, modelowania terenu, analiz dostępności i analiz sieciowych.</p>
-<article class="gr-feature" aria-labelledby="gr-feature-title">
-<div class="gr-feature-copy"><p class="gr-eyebrow">Projekt koncepcyjny · Location Intelligence</p><h3 id="gr-feature-title">GeoRoute Intelligence</h3><p class="gr-subtitle">System wyboru lokalizacji i analizy dostępności sieciowej</p><p>Koncepcja platformy wspierającej wybór lokalizacji punktów operacyjnych, centrów logistycznych i placówek usługowych na podstawie czasu dojazdu, zasięgu obsługi i rozmieszczenia klientów.</p><a class="package-btn gr-cta" href="georoute-intelligence/">Poznaj projekt →</a></div>
-<div class="gr-feature-visual"><p class="gr-diagram-label">Schemat planowanego procesu analizy</p><div class="gr-preview-flow"><span>Wybór lokalizacji</span><span>Analiza sieci drogowej</span><span>Ranking i rekomendacje</span></div><p class="gr-tech">Python · PostGIS · Routing · WebGIS</p></div>
-</article>
 <div class="map-grid">
 <!-- 1. Analiza potencjału działki -->
 <div class="map-card">
