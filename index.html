@@ -63,7 +63,7 @@
 <span class="logo-text">Genius Loci</span>
 </a>
 <ul class="nav-links">
-<li><a class="nav-georoute" href="georoute-intelligence/">GeoRoute Intelligence</a></li>
+<li><a class="nav-georoute" href="#projects">Projekty WebGIS</a></li>
 <li><a data-i18n="navServices" href="#uslugi">Usługi</a></li>
 <li><a data-i18n="navPackages" href="#pakiety">Pakiety</a></li>
 <li><a data-i18n="navWhy" href="#dlaczego">Dlaczego ja?</a></li>
@@ -83,23 +83,36 @@
 <h1 data-i18n="heroTitle">Analizy przestrzenne GIS dla nieruchomości i biznesu</h1>
 <p data-i18n="heroDesc">Duch miejsca ukryty w danych. Analizy przestrzenne, wizualizacje, modelowanie terenu i automatyzacja przetwarzania danych dla biznesu, nauki i rynku nieruchomości.</p>
 <a class="btn" data-i18n="heroBtn" href="#kontakt">Porozmawiajmy o Twoim projekcie</a>
-<a class="btn gr-hero-link" href="#georoute">Poznaj GeoRoute Intelligence</a>
+<a class="btn gr-hero-link" href="#projects">Zobacz projekty WebGIS</a>
 </div>
 </header>
-<section class="gr-showcase" id="georoute" aria-labelledby="gr-home-title">
-<div class="container">
-<div class="gr-showcase-panel">
+<section class="gr-showcase" id="projects" aria-label="Projekty WebGIS">
+<div class="container project-pair">
+<article class="gr-showcase-panel" id="georoute" aria-labelledby="georoute-title">
 <div class="gr-showcase-text">
-<p class="gr-project-kicker">Autorski projekt inżynierski · Location Intelligence</p>
-<h2 id="gr-home-title">GeoRoute Intelligence</h2>
-<p class="gr-showcase-tagline">Porównuj lokalizacje. Poznaj dostępność. Podejmuj decyzje w oparciu o dane.</p>
-<p>Działający prototyp WebGIS do porównywania lokalizacji biznesowych na podstawie czasów dojazdu po sieci drogowej, potencjału demograficznego i konkurencji. Zbudowany i testowany na danych Krakowa i okolic.</p>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="georoute-intelligence/#demo">Wypróbuj interaktywne demo <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="georoute-intelligence/">Poznaj projekt</a></div>
-<p class="gr-tech-line">Python · NetworkX · PostGIS · FastAPI · Leaflet</p>
+<p class="gr-project-kicker">Location Intelligence · Kraków</p>
+<h2 id="georoute-title"><a href="georoute-intelligence/">GeoRoute Intelligence</a></h2>
+<p class="gr-showcase-tagline">Gdzie otworzyć kolejny punkt usługowy?</p>
+<p>Porównaj trzy lokalizacje w Krakowie. Sprawdź, ilu mieszkańców może dojechać do każdej z nich w wybranym czasie i ile konkurencyjnych firm działa w okolicy.</p>
 </div>
-<figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Poznaj projekt"><img src="assets/georoute/assessment.webp" alt="Zrzut aplikacji z mapą, obszarami dostępności i rankingiem lokalizacji" width="2048" height="1150" decoding="async"></a><figcaption>Rzeczywisty zrzut WebGIS · inne współrzędne niż w demo · mapa © OpenStreetMap contributors</figcaption></figure>
+<div class="gr-actions"><a class="gr-button gr-button-light" href="georoute-intelligence/#demo">Wypróbuj demo <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="georoute-intelligence/" aria-label="Poznaj projekt GeoRoute Intelligence">Poznaj projekt</a></div>
+<figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Poznaj projekt"><img src="assets/georoute/assessment.webp" alt="Zrzut aplikacji z mapą, obszarami dostępności i rankingiem lokalizacji" width="2048" height="1150" decoding="async"></a><figcaption>Przykład dla innej lokalizacji · mapa © OpenStreetMap contributors</figcaption></figure>
 <dl class="gr-metrics"><div><dt>Krawędzi sieci drogowej</dt><dd>47 886</dd></div><div><dt>Mieszkańców w obszarze analizy</dt><dd>1,16 mln</dd></div><div><dt>Rozdzielczość siatki ludności</dt><dd>125 m</dd></div></dl>
-</div></div></section>
+<p class="gr-tech-line">Python · NetworkX · PostGIS · FastAPI · Leaflet</p>
+</article>
+<article class="gr-showcase-panel" id="viae" aria-labelledby="viae-title">
+<div class="gr-showcase-text">
+<p class="gr-project-kicker">GIS historyczny · Palestyna</p>
+<h2 id="viae-title"><a href="viae-palaestinae/">Viae Palaestinae</a></h2>
+<p class="gr-showcase-tagline">Ile trwała piesza podróż z Jerozolimy do Jerycha?</p>
+<p>Zaplanuj podróż po zrekonstruowanych drogach królestwa Heroda Wielkiego. Porównaj czas marszu w obu kierunkach i sprawdź, jakie stanowiska archeologiczne leżą wzdłuż trasy.</p>
+</div>
+<div class="gr-actions"><a class="gr-button gr-button-light" href="https://danielsobczynski.github.io/viae-palaestinae/">Otwórz atlas <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="viae-palaestinae/" aria-label="Poznaj projekt Viae Palaestinae">Poznaj projekt</a></div>
+<figure class="gr-showcase-figure"><a href="viae-palaestinae/"><img src="assets/viae/Gaza.jpg" width="1600" height="900" alt="Mapa trasy z Jerozolimy do Gazy z profilem wysokości i czasem marszu" decoding="async"></a><figcaption>Jerozolima – Gaza · 92,65 km · 23 godz. 41 min marszu według modelu</figcaption></figure>
+<dl class="gr-metrics"><div><dt>Drogi</dt><dd>111</dd></div><div><dt>Odcinki źródłowe</dt><dd>387</dd></div><div><dt>Stanowiska</dt><dd>8 524</dd></div></dl>
+<p class="gr-tech-line">Python · GDAL · JavaScript · Leaflet · SRTM</p>
+</article>
+</div></section>
 <section class="services" id="uslugi">
 <div class="container">
 <h2 class="section-title" data-i18n="sectionServicesTitle">Usługi analiz przestrzennych GIS</h2>

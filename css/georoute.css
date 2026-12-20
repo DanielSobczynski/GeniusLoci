@@ -224,3 +224,41 @@
   html { scroll-behavior:auto; }
   .gr-score-track span { transition:none; }
 }
+
+/* Featured WebGIS projects */
+#projects, #viae { scroll-margin-top: 110px; }
+.project-pair, .vp-directions { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.project-pair article { display:flex; flex-direction:column; align-items:stretch; gap:20px; padding:clamp(20px,2.4vw,32px); }
+.project-pair #viae { background:#483e33; }
+.project-pair #viae :is(.gr-project-kicker,.gr-tech-line,figcaption,dt) { color:#eee0cb; }
+.project-pair #viae :is(.gr-metrics,.gr-metrics div,.gr-button-ghost) { border-color:#968570; }
+.project-pair h2 { font-size:clamp(1.9rem,3vw,2.65rem); }
+.project-pair h2 a { color:inherit; }
+.project-pair h2 a:hover { text-decoration:underline; text-underline-offset:5px; }
+.project-pair .gr-actions { margin-top:auto; }
+.project-pair .gr-tech-line { margin:0; }
+.project-pair .gr-metrics { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.project-pair .gr-metrics div { padding:12px; }
+.project-pair .gr-metrics dt { font-size:.76rem; }
+.project-pair figcaption { min-height:2.9em; }
+.vp-directions a { display:grid; gap:6px; border:1px solid var(--gr-line); border-radius:12px; overflow:hidden; background:white; padding:20px; color:var(--gr-deep); font-size:.91rem; }
+.vp-directions a:hover { border-color:var(--gr-green); background:var(--gr-paper); }
+.vp-directions span { font-weight:600; font-size:1.04rem; }
+.vp-directions strong { font-size:2rem; line-height:1.2; }
+.vp-directions img { width:100%; height:auto; margin-top:12px; border:1px solid var(--gr-line); border-radius:6px; }
+@media(max-width:900px) {
+  .project-pair,.vp-directions { grid-template-columns:minmax(0,1fr); }
+  .project-pair figcaption { min-height:0; }
+  #projects,#viae { scroll-margin-top:160px; }
+}
+@media(max-width:520px) {
+  .project-pair .gr-metrics { grid-template-columns:1fr; }
+  .gr-intro-copy h1 { font-size:clamp(2rem,10vw,2.65rem); }
+}
+@supports (grid-template-rows: subgrid) {
+  @media(min-width:901px) {
+    .project-pair article { display:grid; grid-template-columns:minmax(0,1fr); grid-row:span 5; grid-template-rows:subgrid; }
+    .project-pair .gr-actions { margin:0; align-content:start; }
+    .project-pair .gr-metrics { align-self:stretch; }
+  }
+}
