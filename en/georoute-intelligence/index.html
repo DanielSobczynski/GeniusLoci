@@ -6,7 +6,8 @@
 <link rel="canonical" href="https://danielsobczynski.github.io/GeniusLoci/en/georoute-intelligence/"><link rel="alternate" hreflang="pl" href="https://danielsobczynski.github.io/GeniusLoci/georoute-intelligence/"><link rel="alternate" hreflang="en" href="https://danielsobczynski.github.io/GeniusLoci/en/georoute-intelligence/">
 <meta name="theme-color" content="#f4f0e8"><meta property="og:type" content="website"><meta property="og:title" content="GeoRoute Intelligence | Location intelligence & WebGIS | Genius Loci"><meta property="og:description" content="A working WebGIS prototype for comparing business locations using road-network travel times, population-based potential demand and competition. Built and tested on data for Kraków and its surroundings."><meta property="og:image" content="https://danielsobczynski.github.io/GeniusLoci/assets/georoute/assessment.webp"><meta property="og:url" content="https://danielsobczynski.github.io/GeniusLoci/en/georoute-intelligence/">
 <link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/georoute.css">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap">
+
+<link rel="stylesheet" href="../../assets/engine/leaflet.css"><script defer src="../../assets/engine/leaflet.js"></script><script defer src="../../assets/engine/proj4.js"></script>
 <script src="../../js/georoute-demo.js" defer></script>
 <link rel="stylesheet" href="../../css/studio.css"><script defer src="../../js/studio.js"></script></head>
 <body id="home" data-project="1" class="gr-case-page">
@@ -24,18 +25,28 @@
 </header>
 
 <section class="gr-case-section" id="demo">
-<div class="gr-section-head"><div><p class="gr-project-kicker">Case study · Kraków</p><h2>Where to open the next service location?</h2></div><p>Compare three example fitness club locations. Change the time limit and business priorities to see how the ranking changes.</p></div>
+<div class="gr-section-head"><div><p class="gr-project-kicker">Case study · Kraków</p><h2>Where to open the next service location?</h2></div><p>Drag the fitness club markers or select A, B or C and click inside Kraków. Compare population, driving time and competition.</p></div>
 <div class="gr-demo-shell">
-<div class="gr-demo-toolbar"><div><strong>Location comparison</strong><span>Inbound driving · precomputed results</span></div><a class="gr-text-link" href="#assumptions">Method & limitations ↓</a></div>
+<div class="gr-demo-toolbar"><div><strong>Location comparison</strong><span>Inbound driving · road network</span></div><a class="gr-text-link" href="#assumptions">Method & limitations ↓</a></div>
+<div class="geo-live" data-source="../../assets/engine/krakow.json">
+<div class="geo-tools"><strong>Site</strong><div id="sites"></div><label class="geo-time"><select id="geo-limit" aria-label="Time limit"><option value="5">5 min</option><option value="10">10 min</option><option value="15" selected>15 min</option></select></label>
+<button id="geo-fit">Fit sites</button><button id="geo-reset">Reset sites</button>
+<label><input type="checkbox" id="osm"> OSM streets</label></div>
+<div id="demo-map" aria-label="Kraków road network"></div>
+<div id="geo-key"></div><form id="geo-form">
+<label>Latitude <input id="lat" type="number" step="any" min="-90" max="90" required></label>
+<label>Longitude <input id="lon" type="number" step="any" min="-180" max="180" required></label>
+<button>Move site</button><span id="map-status" role="status">Loading network…</span></form>
+<small>© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> · ODbL 1.0 · Geofabrik · GUS NSP 2021 · <a href="../../assets/engine/krakow.json">Data ↗</a></small></div>
 <div class="gr-demo-grid">
 <aside class="gr-demo-controls" aria-label="Analysis settings"><fieldset><legend>Maximum travel time</legend><div class="gr-time-options">
 <label><input type="radio" name="cutoff" value="5" ><span>5 min</span></label><label><input type="radio" name="cutoff" value="10" ><span>10 min</span></label><label><input type="radio" name="cutoff" value="15" checked><span>15 min</span></label>
 </div></fieldset><fieldset><legend>Criteria weights</legend><div class="gr-weight"><label for="weight-0">Accessible population</label><output id="weight-value-0" for="weight-0">60</output><input id="weight-0" type="range" min="0" max="100" step="1" value="60" data-weight="0"></div><div class="gr-weight"><label for="weight-1">Short mean travel time</label><output id="weight-value-1" for="weight-1">40</output><input id="weight-1" type="range" min="0" max="100" step="1" value="40" data-weight="1"></div><div class="gr-weight"><label for="weight-2">Low competition</label><output id="weight-value-2" for="weight-2">0</output><input id="weight-2" type="range" min="0" max="100" step="1" value="0" data-weight="2"></div></fieldset><p class="gr-normalized" id="normalized"></p><div class="gr-preset-buttons"><button type="button" class="gr-small-btn" data-preset="default">Default</button><button type="button" class="gr-small-btn" data-preset="equal">Equal weights</button></div><p class="gr-help">Weights are automatically normalised to 100%. The example ranking updates without calling the backend.</p></aside>
-<div class="gr-demo-results"><div class="gr-winner" id="winner" role="status" aria-live="polite"></div><h3>Candidate ranking</h3><div id="ranking" class="gr-ranking"></div><div class="gr-demo-footer"><button id="export" type="button" class="gr-small-btn gr-export">Export comparison CSV ↓</button><button id="load-map" type="button" class="gr-small-btn">Show locations on map ↗︎</button></div><noscript><p>JavaScript is required to change demo parameters. Methodology and actual application results are shown below.</p></noscript></div>
+<div class="gr-demo-results"><div class="gr-winner" id="winner" role="status" aria-live="polite"></div><h3>Candidate ranking</h3><div id="ranking" class="gr-ranking"></div><div class="gr-demo-footer"><button id="export" type="button" class="gr-small-btn gr-export">Export comparison CSV ↓</button></div><noscript><p>JavaScript is required to change demo parameters. Methodology and actual application results are shown below.</p></noscript></div>
 </div>
-<div id="map-panel" class="gr-map-panel" hidden><div class="gr-map-head"><div><h3>Three reference points</h3><p>Map shows candidate positions without calculating new isochrones.</p></div><button id="close-map" type="button" class="gr-small-btn">Hide map</button></div><div id="demo-map" class="gr-demo-map" aria-label="Map of reference locations"></div><p id="map-status" role="status"></p><ul class="gr-point-list" id="point-links"></ul></div>
+
 </div>
-<p class="gr-note">The demo uses saved engine results. Travel times are rounded to two decimals, so scores may differ slightly from the API response. Results are relative to these three locations, not success probabilities or sales forecasts. The analysis extent includes the surroundings of Kraków.</p>
+<p class="gr-note">Each segment shows the longer of the two driving times from its endpoints to the site. Grey means at least one endpoint is out of reach. The model snaps each location to the nearest node within 250 m. It excludes the connecting leg and traffic delays. Results include the surrounding area. Scores are relative to the three sites and do not predict sales.</p>
 </section>
 <section class="gr-case-section gr-app-section" id="application"><div class="gr-section-head"><div><h2>Working WebGIS application</h2></div><p>The full application lets users select 2–5 custom locations, run network calculations, visualise approximate isochrones and export results. Below are actual implementation screenshots.</p></div>
 <div class="gr-gallery"><figure class="gr-shot"><a href="../../assets/georoute/route.webp" target="_blank" rel="noopener" aria-label="Enlarge screenshot: Route planning interface"><img src="../../assets/georoute/route.webp" width="2048" height="1132" alt="Route planning interface" loading="lazy" decoding="async"></a><figcaption>Road-network route planning · map © OpenStreetMap contributors</figcaption></figure><figure class="gr-shot"><a href="../../assets/georoute/study-area.webp" target="_blank" rel="noopener" aria-label="Enlarge screenshot: Map of the Kraków study area"><img src="../../assets/georoute/study-area.webp" width="2048" height="1148" alt="Map of the Kraków study area" loading="lazy" decoding="async"></a><figcaption>Study area and analysis settings · map © OpenStreetMap contributors</figcaption></figure></div>
