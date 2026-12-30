@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transport Analyzer | Dostępność transportu publicznego w Krakowie | Genius Loci</title><meta name="description" content="Wybierz Tyniec, Pychowice lub Stary Kleparz. Porównaj, do ilu miejsc dotrzesz pieszo, autobusem i tramwajem o różnych porach dnia. Model uwzględnia dojścia, oczekiwanie i przesiadki.">
+<link rel="canonical" href="https://danielsobczynski.github.io/GeniusLoci/transport-analyzer/">
+<link rel="alternate" hreflang="pl" href="https://danielsobczynski.github.io/GeniusLoci/transport-analyzer/"><link rel="alternate" hreflang="en" href="https://danielsobczynski.github.io/GeniusLoci/en/transport-analyzer/">
+<meta property="og:type" content="website"><meta property="og:title" content="Transport Analyzer | Dostępność transportu publicznego w Krakowie | Genius Loci">
+<meta property="og:image" content="https://danielsobczynski.github.io/GeniusLoci/assets/transport/tyniec.webp"><meta property="og:description" content="Wybierz Tyniec, Pychowice lub Stary Kleparz. Porównaj, do ilu miejsc dotrzesz pieszo, autobusem i tramwajem o różnych porach dnia. Model uwzględnia dojścia, oczekiwanie i przesiadki.">
+<meta property="og:url" content="https://danielsobczynski.github.io/GeniusLoci/transport-analyzer/">
+<link rel="icon" href="../assets/favicon.png"><link rel="stylesheet" href="../css/style.css"><link rel="stylesheet" href="../css/georoute.css"><link rel="stylesheet" href="../css/transport.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap">
+<script defer src="../js/transport.js"></script>
+</head>
+<body class="gr-case-page ta-page">
+<nav class="navbar"><div class="container nav-container"><a class="logo-link" href="../"><img class="logo-img" src="../assets/logo.png" alt=""><span class="logo-text">Genius Loci</span></a>
+<ul class="nav-links gr-case-nav"><li><a href="#profile">Tyniec</a></li><li><a href="#method">Metoda</a></li><li><a href="#sources">Źródła</a></li><li><a href="https://danielsobczynski.github.io/transport-analyzer/">Otwórz mapę ↗</a></li></ul>
+<div class="lang-switch"><a class="lang-btn active" href="./" hreflang="pl" lang="pl">PL</a><span>|</span><a class="lang-btn" href="../en/transport-analyzer/" hreflang="en" lang="en">EN</a></div></div></nav>
+<main class="container gr-case">
+<a class="gr-back" href="../#transport">← Wróć do Genius Loci</a>
+
+<header class="gr-case-intro">
+<div class="gr-intro-copy"><p class="gr-project-kicker">Transport publiczny · Kraków</p>
+<h1>Transport Analyzer</h1>
+<p class="gr-intro-lead">Jak daleko dotrzesz w godzinę z Tyńca?</p><p>Wybierz Tyniec, Pychowice lub Stary Kleparz. Porównaj, do ilu miejsc dotrzesz pieszo, autobusem i tramwajem o różnych porach dnia. Model uwzględnia dojścia, oczekiwanie i przesiadki.</p>
+<div class="gr-actions"><a class="gr-button gr-button-primary" href="https://danielsobczynski.github.io/transport-analyzer/">Otwórz mapę ↗</a><a class="gr-button gr-button-outline" href="https://github.com/DanielSobczynski/transport-analyzer">Kod na GitHubie ↗</a></div></div>
+<figure class="gr-shot"><a href="https://danielsobczynski.github.io/transport-analyzer/"><img src="../assets/transport/tyniec.webp" width="2048" height="1147" alt="Mapa dostępności z Tyńca 25 grudnia o 07:30. W zasięgu godziny mieszka 14 248 osób."></a><figcaption>Tyniec · 25 grudnia 2026 · 07:30 · 60 min · © OpenStreetMap contributors</figcaption></figure>
+<dl class="gr-metrics"><div><dt>Scenariuszy na mapie</dt><dd>60</dd></div><div><dt>Rozdzielczość siatki</dt><dd>125 m</dd></div><div><dt>Krok czasowy analizy</dt><dd>5 min</dd></div></dl></header>
+<section class="gr-case-section" id="profile">
+<div class="gr-section-head"><div><p class="gr-project-kicker">Tyniec · 25 grudnia 2026 · podróż do 60 minut</p>
+<h2>Co zmienia pięć minut?</h2></div>
+<p>Przy wyjściu o 07:25 w zasięgu godziny znalazły się obszary zamieszkane przez 428 309 osób. O 07:30 było to już tylko 14 248 osób. O 08:05 liczba ta wzrosła do 445 419.</p></div>
+<div class="ta-plot" hidden>
+<div class="ta-top"><output aria-live="polite"></output><div class="ta-tabs"><button>Mieszkańcy</button><button>POI</button></div></div>
+<div class="ta-bars" role="group" aria-label="Godzina wyjścia"></div><div class="ta-times"><span>07:00</span><span>07:30</span><span>08:00</span><span>08:30</span></div>
+<p class="gr-prototype">Wybierz słupek lub użyj strzałek w lewo i w prawo. Każdy słupek oznacza inną godzinę wyjścia z tego samego miejsca.</p></div>
+<p class="gr-prototype">Wyniki opisują jeden świąteczny rozkład jazdy. Liczba mieszkańców dotyczy obszarów w zasięgu podróży. Punkty POI obejmują również przystanki. Model pomija opóźnienia i godziny otwarcia.</p>
+</section>
+<section class="gr-case-section" id="method"><div class="gr-section-head"><div><p class="gr-project-kicker">Python · GTFS · CSA · DuckDB · MapLibre GL JS</p><h2>Jak powstała mapa?</h2></div>
+<p>Dla trzech lokalizacji, czterech dat i pięciu godzin wyjścia obliczyłem 60 scenariuszy. W aplikacji porównasz zasięgi dla 15, 30, 45 i 60 minut oraz pobierzesz zestawienie CSV.</p></div>
+<div class="gr-method-grid"><article><h3>Rozkłady jazdy</h3><p>W DuckDB łączę trzy zbiory GTFS krakowskiego ZTP. Dla każdej daty wybieram aktywne kursy i porządkuję odcinki przejazdów według godziny odjazdu.</p></article><article><h3>Dojścia i przesiadki</h3><p>Sieć piesza z OpenStreetMap łączy przystanki z siatką ludności i punktami POI. Model zakłada prędkość 4,8 km/h, do 1 200 m dojścia na każdym końcu podróży i do 500 m marszu przy przesiadce.</p></article><article><h3>Najwcześniejsze dotarcie</h3><p>W Pythonie zaimplementowałem Connection Scan Algorithm (CSA). Dla każdego celu porównuję czas przejazdu z dojściami i czas samego marszu. Do wyniku wliczam cel tylko raz.</p></article></div></section>
+<section class="gr-case-section" id="sources"><div class="gr-section-head"><div><p class="gr-project-kicker">Daniel Sobczyński · Genius Loci</p><h2>Źródła danych</h2></div>
+<p><a class="gr-repo-link" href="https://gtfs.ztp.krakow.pl/">ZTP Kraków · GTFS ↗</a><br><a class="gr-repo-link" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL 1.0 ↗</a><br><a class="gr-repo-link" href="../georoute-intelligence/">GeoRoute Intelligence · siatka ludności i POI →</a></p></div></section>
+<div class="gr-actions"><a class="gr-button gr-button-primary" href="https://danielsobczynski.github.io/transport-analyzer/">Otwórz mapę ↗</a><a class="gr-button gr-button-outline" href="../#projects">Wszystkie projekty →</a></div>
+</main></body></html>
