@@ -11,19 +11,21 @@
 <link rel="icon" href="../../assets/favicon.png"><link rel="stylesheet" href="../../css/style.css"><link rel="stylesheet" href="../../css/georoute.css"><link rel="stylesheet" href="../../css/transport.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap">
 <script defer src="../../js/transport.js"></script>
-</head>
-<body class="gr-case-page ta-page">
-<nav class="navbar"><div class="container nav-container"><a class="logo-link" href="../"><img class="logo-img" src="../../assets/logo.png" alt=""><span class="logo-text">Genius Loci</span></a>
-<ul class="nav-links gr-case-nav"><li><a href="#profile">Tyniec</a></li><li><a href="#method">Method</a></li><li><a href="#sources">Sources</a></li><li><a href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗</a></li></ul>
-<div class="lang-switch"><a class="lang-btn" href="../../transport-analyzer/" hreflang="pl" lang="pl">PL</a><span>|</span><a class="lang-btn active" href="./" hreflang="en" lang="en">EN</a></div></div></nav>
-<main class="container gr-case">
+<link rel="stylesheet" href="../../css/studio.css"><script defer src="../../js/studio.js"></script></head>
+<body id="home" data-project="0" class="gr-case-page ta-page">
+<a class="skip" href="#content">Skip to content</a>
+<nav class="top"><div class="wrap bar">
+<a class="brand" href="../"><img width="44" height="44" src="../../assets/logo.png" alt="">Genius Loci</a>
+<div id="links"><a href="../#projects">Projects</a><a href="../#uslugi">Expertise</a><a href="../#dlaczego">About</a><a href="../#pakiety">Services</a><a href="../#kontakt">Contact</a></div><div class="langs"><a lang="pl" hreflang="pl" href="../../transport-analyzer/">PL</a><a lang="en" hreflang="en" class="active" aria-current="page" href="./">EN</a></div>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button></div></nav>
+<main id="content" class="container gr-case">
 <a class="gr-back" href="../#transport">← Back to Genius Loci</a>
 
 <header class="gr-case-intro">
 <div class="gr-intro-copy"><p class="gr-project-kicker">Public transport · Kraków</p>
 <h1>Transport Analyzer</h1>
 <p class="gr-intro-lead">How far can you travel from Tyniec in an hour?</p><p>Start in Tyniec, Pychowice or Stary Kleparz. Compare how many places you can reach on foot, by bus and by tram at different times of day. Travel times include walking, waiting and transfers.</p>
-<div class="gr-actions"><a class="gr-button gr-button-primary" href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗</a><a class="gr-button gr-button-outline" href="https://github.com/DanielSobczynski/transport-analyzer">View on GitHub ↗</a></div></div>
+<div class="gr-actions"><a class="gr-button gr-button-primary" href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗︎</a><a class="gr-button gr-button-outline" href="https://github.com/DanielSobczynski/transport-analyzer">View on GitHub ↗︎</a></div></div>
 <figure class="gr-shot"><a href="https://danielsobczynski.github.io/transport-analyzer/"><img src="../../assets/transport/tyniec.webp" width="2048" height="1147" alt="Travel times from Tyniec at 07:30 on 25 December. The hour-long travel zone contains 14,248 residents."></a><figcaption>Tyniec · 25 December 2026 · 07:30 · 60 min · © OpenStreetMap contributors</figcaption></figure>
 <dl class="gr-metrics"><div><dt>Map scenarios</dt><dd>60</dd></div><div><dt>Grid resolution</dt><dd>125 m</dd></div><div><dt>Profile interval</dt><dd>5 min</dd></div></dl></header>
 <section class="gr-case-section" id="profile">
@@ -39,7 +41,8 @@
 <section class="gr-case-section" id="method"><div class="gr-section-head"><div><p class="gr-project-kicker">Python · GTFS · CSA · DuckDB · MapLibre GL JS</p><h2>How did I build the map?</h2></div>
 <p>I calculated 60 scenarios across three origins, four dates and five departure times. Compare 15, 30, 45 and 60 minute travel budgets and download a CSV summary.</p></div>
 <div class="gr-method-grid"><article><h3>Timetables</h3><p>I combine three ZTP Kraków GTFS feeds in DuckDB, select active trips for each date and order connections by departure time.</p></article><article><h3>Walking and transfers</h3><p>An OpenStreetMap walking network links stops to population cells and points of interest. The model assumes 4.8 km/h, up to 1,200 m of walking at either end and up to 500 m between stops.</p></article><article><h3>Earliest arrival</h3><p>I implemented the Connection Scan Algorithm (CSA) in Python. For each destination I compare the transit journey, including walking, with a direct walk and count each reachable destination once.</p></article></div></section>
+<section class="gr-case-section" id="engineering"><div class="gr-section-head"><div><h2>Data flow</h2><p>GTFS timetables and OpenStreetMap paths → pedestrian graph and scheduled connections → CSA scan → 125 m grid → MapLibre GL JS</p></div><div><h2>Results and limitations</h2><p>Leaving Tyniec at 07:25 put 428,309 residents within an hour. At 07:30 that number fell to 14,248. These estimates use the timetable for 25 December 2026. Each origin and day has five mapped departures. The chart samples departures every five minutes.</p></div></div></section>
 <section class="gr-case-section" id="sources"><div class="gr-section-head"><div><p class="gr-project-kicker">Daniel Sobczyński · Genius Loci</p><h2>Data sources</h2></div>
-<p><a class="gr-repo-link" href="https://gtfs.ztp.krakow.pl/">ZTP Kraków · GTFS ↗</a><br><a class="gr-repo-link" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL 1.0 ↗</a><br><a class="gr-repo-link" href="../georoute-intelligence/">GeoRoute Intelligence · population grid and POIs →</a></p></div></section>
-<div class="gr-actions"><a class="gr-button gr-button-primary" href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗</a><a class="gr-button gr-button-outline" href="../#projects">All projects →</a></div>
-</main></body></html>
+<p><a class="gr-repo-link" href="https://gtfs.ztp.krakow.pl/">ZTP Kraków · GTFS ↗︎</a><br><a class="gr-repo-link" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors · ODbL 1.0 ↗︎</a><br><a class="gr-repo-link" href="../georoute-intelligence/">GeoRoute Intelligence · population grid and POIs →</a></p></div></section>
+<div class="gr-actions"><a class="gr-button gr-button-primary" href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗︎</a><a class="gr-button gr-button-outline" href="../#projects">All projects →</a></div>
+<aside class="more"><b>More projects</b><a href="../georoute-intelligence/">GeoRoute Intelligence →</a><a href="../viae-palaestinae/">Viae Palaestinae →</a><a href="../#kontakt">Contact ↗︎</a></aside></main><footer class="end"><div class="wrap"><a href="../">© Genius Loci · Daniel Sobczyński</a><a href="https://github.com/DanielSobczynski">GitHub ↗︎</a><a href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/">LinkedIn ↗︎</a><a href="mailto:geniuslocids@gmail.com">geniuslocids@gmail.com</a><a href="#home">Back to top ↑</a></div></footer></body></html>

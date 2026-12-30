@@ -1,352 +1,86 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="pl">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
 <!-- SEO -->
-<title>Analizy przestrzenne GIS | Nieruchomości i biznes | Genius Loci</title>
-<meta content="Genius Loci – specjalistyczny konsulting GIS. Analizy przestrzenne dla nieruchomości i biznesu, analiza działek, potencjału inwestycyjnego, lokalizacji oraz profesjonalne mapy i wizualizacje." name="description"/>
-<link href="https://danielsobczynski.github.io/GeniusLoci/" rel="canonical"/>
+<link href="https://danielsobczynski.github.io/GeniusLoci/" rel="canonical">
 <!-- Google Search Console -->
-<meta content="ZsCrEOehFnZU1zxA1leEuqWq3y1N7Se_gf2u3YqV1os" name="google-site-verification"/>
+<meta content="ZsCrEOehFnZU1zxA1leEuqWq3y1N7Se_gf2u3YqV1os" name="google-site-verification">
 <!-- Open Graph -->
-<meta content="website" property="og:type"/>
-<meta content="Genius Loci" property="og:site_name"/>
-<meta content="pl_PL" property="og:locale"/>
-<meta content="Analizy przestrzenne GIS | Genius Loci" property="og:title"/>
-<meta content="Analizy przestrzenne GIS dla nieruchomości i biznesu – działki, lokalizacje, potencjał inwestycyjny, dostępność oraz mapy i wizualizacje." property="og:description"/>
-<meta content="https://danielsobczynski.github.io/GeniusLoci/" property="og:url"/>
-<meta content="https://danielsobczynski.github.io/GeniusLoci/assets/og-image.jpg" property="og:image"/>
-<meta content="Genius Loci – analizy przestrzenne GIS" property="og:image:alt"/>
+<meta content="website" property="og:type">
+<meta content="Genius Loci" property="og:site_name">
+<meta content="pl_PL" property="og:locale">
+<meta content="https://danielsobczynski.github.io/GeniusLoci/" property="og:url">
+<meta content="https://danielsobczynski.github.io/GeniusLoci/assets/og-image.jpg" property="og:image">
+
 <!-- Favicon -->
-<link href="assets/favicon.png" rel="icon" type="image/png"/>
+<link href="assets/favicon.png" rel="icon" type="image/png">
 <!-- Appearance -->
-<meta content="#F4F0E8" name="theme-color"/>
+<meta content="#F4F0E8" name="theme-color">
 <!-- Styles -->
-<link href="css/style.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
 <!-- Structured Data -->
-<script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "ProfessionalService",
-        "name": "Genius Loci",
-        "url": "https://danielsobczynski.github.io/GeniusLoci/",
-        "description": "Specjalistyczny konsulting GIS i analizy przestrzenne dla nieruchomości i biznesu.",
-        "areaServed": {
-            "@type": "Country",
-            "name": "Polska"
-        },
-        "serviceType": [
-            "Analizy przestrzenne GIS",
-            "Analiza działek",
-            "Analiza potencjału inwestycyjnego",
-            "Analiza lokalizacji",
-            "Mapy i wizualizacje przestrzenne",
-            "Automatyzacja GIS"
-        ],
-        "founder": {
-            "@type": "Person",
-            "name": "Daniel Sobczyński"
-        }
-    }
-    </script>
-<link href="css/georoute.css" rel="stylesheet">
-<link rel="stylesheet" href="css/transport.css">
-</head>
-<body>
-<nav class="navbar">
-<div class="container nav-container">
-<a class="logo-link" href="#home">
-<!-- Wykorzystanie Twojego logo w nawigacji -->
-<img alt="Genius Loci Logo" class="logo-img" src="assets/logo.png"/>
-<span class="logo-text">Genius Loci</span>
-</a>
-<ul class="nav-links">
-<li><a class="nav-georoute" href="#projects">Projekty WebGIS</a></li>
-<li><a data-i18n="navServices" href="#uslugi">Usługi</a></li>
-<li><a data-i18n="navPackages" href="#pakiety">Pakiety</a></li>
-<li><a data-i18n="navWhy" href="#dlaczego">Dlaczego ja?</a></li>
-<li><a data-i18n="navPortfolio" href="#portfolio">Portfolio</a></li>
-<li><a data-i18n="navContact" href="#kontakt">Kontakt</a></li>
-</ul>
-<div class="lang-switch">
-<a class="lang-btn active" href="./" hreflang="pl" id="btn-pl" lang="pl">PL</a>
-<span>|</span>
-<a class="lang-btn" href="en/" hreflang="en" id="btn-en" lang="en">EN</a>
-</div>
-</div>
-</nav>
-<header class="hero" id="home">
-<div class="container">
-<p class="hero-subtitle" data-i18n="heroSubtitle">Specjalistyczny konsulting GIS</p>
-<h1 data-i18n="heroTitle">Analizy przestrzenne GIS dla nieruchomości i biznesu</h1>
-<p data-i18n="heroDesc">Duch miejsca ukryty w danych. Analizy przestrzenne, wizualizacje, modelowanie terenu i automatyzacja przetwarzania danych dla biznesu, nauki i rynku nieruchomości.</p>
-<a class="btn" data-i18n="heroBtn" href="#kontakt">Porozmawiajmy o Twoim projekcie</a>
-<a class="btn gr-hero-link" href="#projects">Zobacz projekty WebGIS</a>
-</div>
-</header>
-<section class="gr-showcase" id="projects" aria-label="Projekty WebGIS">
-<div class="container ta-feature">
-<article class="gr-showcase-panel" id="transport" aria-labelledby="transport-title">
-<div class="gr-showcase-text">
-<p class="gr-project-kicker">Transport publiczny · Kraków</p>
-<h2 id="transport-title"><a href="transport-analyzer/">Transport Analyzer</a></h2>
-<p class="gr-showcase-tagline">Jak daleko dotrzesz w godzinę z Tyńca?</p>
+<title>Genius Loci | Geospatial Data Science Studio · Daniel Sobczyński</title>
+<meta name="description" content="Daniel Sobczyński. Modelowanie transportu, analizy lokalizacji, GIS historyczny i aplikacje mapowe. Kraków i współpraca zdalna."><meta property="og:title" content="Genius Loci · Geospatial Data Science Studio"><meta property="og:description" content="Daniel Sobczyński. Modelowanie transportu, analizy lokalizacji, GIS historyczny i aplikacje mapowe. Kraków i współpraca zdalna.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Genius Loci", "url": "https://danielsobczynski.github.io/GeniusLoci/", "description": "Daniel Sobczyński. Modelowanie transportu, analizy lokalizacji, GIS historyczny i aplikacje mapowe. Kraków i współpraca zdalna.", "founder": {"@type": "Person", "name": "Daniel Sobczyński", "sameAs": ["https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/", "https://github.com/DanielSobczynski"]}, "email": "geniuslocids@gmail.com"}</script>
+<link rel="stylesheet" href="css/studio.css"><script defer src="js/studio.js"></script>
+<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="pl" rel="alternate"><link href="https://danielsobczynski.github.io/GeniusLoci/en/" hreflang="en" rel="alternate"></head>
+<body id="home"><a class="skip" href="#content">Przejdź do treści</a>
+<nav class="top"><div class="wrap bar">
+<a class="brand" href="./"><img width="44" height="44" src="assets/logo.png" alt="">Genius Loci</a>
+<div id="links"><a href="#projects">Projekty</a><a href="#uslugi">Kompetencje</a><a href="#dlaczego">O mnie</a><a href="#pakiety">Usługi</a><a href="#kontakt">Kontakt</a></div><div class="langs"><a lang="pl" hreflang="pl" class="active" aria-current="page" href="./">PL</a><a lang="en" hreflang="en" href="en/">EN</a></div>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button></div></nav>
+<main id="content">
+<header class="cover"><div class="wrap"><div class="intro">
+<p class="label"><i></i>Geospatial Data Science Studio</p>
+<h1>Analizy przestrzenne<br>i <em>modelowanie sieci</em></h1>
+<p>Tworzę modele transportowe i interaktywne mapy. Pomagam wybrać lokalizację, ocenić dostępność usług i odtworzyć dawne szlaki podróży.</p>
+<div class="row"><a class="btn" href="#projects">Zobacz projekty ↓</a><a class="textlink" href="#kontakt">Porozmawiajmy ↗︎</a></div>
+</div><div class="terrain" aria-hidden="true"></div></div></header>
+<div class="wrap byline"><span>Daniel Sobczyński · Kraków, Polska</span><em>Duch miejsca ukryty w danych.</em></div>
+<section class="wrap block" id="projects"><div class="heading"><span>01</span><h2>Wybrane projekty</h2></div>
+<article class="feature" id="transport"><div>
+<p class="label">Transport publiczny · Kraków</p>
+<h3><a href="transport-analyzer/">Transport Analyzer</a></h3>
+<strong>Jak daleko dotrzesz w godzinę z Tyńca?</strong>
 <p>Wybierz Tyniec, Pychowice lub Stary Kleparz. Porównaj, do ilu miejsc dotrzesz pieszo, autobusem i tramwajem o różnych porach dnia. Model uwzględnia dojścia, oczekiwanie i przesiadki.</p>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="https://danielsobczynski.github.io/transport-analyzer/">Otwórz mapę ↗</a><a class="gr-button gr-button-ghost" href="transport-analyzer/">Poznaj projekt →</a></div>
-<p class="gr-tech-line">Python · GTFS · CSA · DuckDB · MapLibre GL JS</p></div>
-<figure class="gr-showcase-figure"><a href="transport-analyzer/"><img src="assets/transport/tyniec.webp" width="2048" height="1147" alt="Mapa dostępności z Tyńca 25 grudnia o 07:30. W zasięgu godziny mieszka 14 248 osób." decoding="async"></a><figcaption>Tyniec · 25 grudnia 2026 · 07:30 · 60 min · © OpenStreetMap contributors</figcaption></figure>
-</article></div>
-<div class="container project-pair">
-<article class="gr-showcase-panel" id="georoute" aria-labelledby="georoute-title">
-<div class="gr-showcase-text">
-<p class="gr-project-kicker">Location Intelligence · Kraków</p>
-<h2 id="georoute-title"><a href="georoute-intelligence/">GeoRoute Intelligence</a></h2>
-<p class="gr-showcase-tagline">Gdzie otworzyć kolejny punkt usługowy?</p>
+<div class="row"><a class="btn" href="https://danielsobczynski.github.io/transport-analyzer/">Otwórz mapę ↗︎</a><a class="textlink" href="transport-analyzer/">Poznaj projekt →</a></div>
+<small>Python · GTFS · CSA · DuckDB · MapLibre GL JS</small></div>
+<div><figure class="gr-showcase-figure"><a href="transport-analyzer/"><img src="assets/transport/tyniec.webp" width="2048" height="1147" alt="Mapa dostępności z Tyńca 25 grudnia o 07:30. W zasięgu godziny mieszka 14 248 osób." decoding="async" loading="lazy"></a><figcaption>Tyniec · 25 grudnia 2026 · 07:30 · 60 min · © OpenStreetMap contributors</figcaption></figure><dl><div><dt>Węzły sieci pieszej</dt><dd>920 026</dd></div><div><dt>Obsługiwane przystanki</dt><dd>3 678</dd></div><div><dt>Próbki dostępności</dt><dd>9 264</dd></div></dl></div></article>
+<article class="feature" id="georoute"><div>
+<p class="label">Location Intelligence · Kraków</p>
+<h3><a href="georoute-intelligence/">GeoRoute Intelligence</a></h3>
+<strong>Gdzie otworzyć kolejny punkt usługowy?</strong>
 <p>Porównaj trzy lokalizacje w Krakowie. Sprawdź, ilu mieszkańców może dojechać do każdej z nich w wybranym czasie i ile konkurencyjnych firm działa w okolicy.</p>
-</div>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="georoute-intelligence/#demo">Wypróbuj demo <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="georoute-intelligence/" aria-label="Poznaj projekt GeoRoute Intelligence">Poznaj projekt</a></div>
-<figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Poznaj projekt"><img src="assets/georoute/assessment.webp" alt="Zrzut aplikacji z mapą, obszarami dostępności i rankingiem lokalizacji" width="2048" height="1150" decoding="async"></a><figcaption>Przykład dla innej lokalizacji · mapa © OpenStreetMap contributors</figcaption></figure>
-<dl class="gr-metrics"><div><dt>Krawędzi sieci drogowej</dt><dd>47 886</dd></div><div><dt>Mieszkańców w obszarze analizy</dt><dd>1,16 mln</dd></div><div><dt>Rozdzielczość siatki ludności</dt><dd>125 m</dd></div></dl>
-<p class="gr-tech-line">Python · NetworkX · PostGIS · FastAPI · Leaflet</p>
-</article>
-<article class="gr-showcase-panel" id="viae" aria-labelledby="viae-title">
-<div class="gr-showcase-text">
-<p class="gr-project-kicker">GIS historyczny · Palestyna</p>
-<h2 id="viae-title"><a href="viae-palaestinae/">Viae Palaestinae</a></h2>
-<p class="gr-showcase-tagline">Ile trwała piesza podróż z Jerozolimy do Jerycha?</p>
+<div class="row"><a class="btn" href="georoute-intelligence/#demo">Wypróbuj demo →</a><a class="textlink" href="georoute-intelligence/">Poznaj projekt →</a></div>
+<small>Python · NetworkX · PostGIS · FastAPI · Leaflet</small></div>
+<div><figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Poznaj projekt"><img src="assets/georoute/assessment.webp" alt="Zrzut aplikacji z mapą, obszarami dostępności i rankingiem lokalizacji" width="2048" height="1150" decoding="async" loading="lazy"></a><figcaption>Przykład dla innej lokalizacji · mapa © OpenStreetMap contributors</figcaption></figure><dl class="gr-metrics"><div><dt>Krawędzi sieci drogowej</dt><dd>47 886</dd></div><div><dt>Mieszkańców w obszarze analizy</dt><dd>1,16 mln</dd></div><div><dt>Rozdzielczość siatki ludności</dt><dd>125 m</dd></div></dl></div></article>
+<article class="feature" id="viae"><div>
+<p class="label">GIS historyczny · Palestyna</p>
+<h3><a href="viae-palaestinae/">Viae Palaestinae</a></h3>
+<strong>Ile trwała piesza podróż z Jerozolimy do Jerycha?</strong>
 <p>Zaplanuj podróż po zrekonstruowanych drogach królestwa Heroda Wielkiego. Porównaj czas marszu w obu kierunkach i sprawdź, jakie stanowiska archeologiczne leżą wzdłuż trasy.</p>
-</div>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="https://danielsobczynski.github.io/viae-palaestinae/">Otwórz atlas <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="viae-palaestinae/" aria-label="Poznaj projekt Viae Palaestinae">Poznaj projekt</a></div>
-<figure class="gr-showcase-figure"><a href="viae-palaestinae/"><img src="assets/viae/Gaza.jpg" width="1600" height="900" alt="Mapa trasy z Jerozolimy do Gazy z profilem wysokości i czasem marszu" decoding="async"></a><figcaption>Jerozolima – Gaza · 92,65 km · 23 godz. 41 min marszu według modelu</figcaption></figure>
-<dl class="gr-metrics"><div><dt>Drogi</dt><dd>111</dd></div><div><dt>Odcinki źródłowe</dt><dd>387</dd></div><div><dt>Stanowiska</dt><dd>8 524</dd></div></dl>
-<p class="gr-tech-line">Python · GDAL · JavaScript · Leaflet · SRTM</p>
-</article>
-</div></section>
-<section class="services" id="uslugi">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionServicesTitle">Usługi analiz przestrzennych GIS</h2>
-<div class="services-grid">
-<!-- 1. Deweloperzy -->
-<div class="service-card">
-<div class="card-icon">🏗️</div>
-<h3 data-i18n="cardDevTitle">Analizy GIS dla Deweloperów i Inwestorów</h3>
-<p data-i18n="cardDevDesc">Analizy chłonności terenu, optymalizacja ukształtowania działki (LiDAR/NMT), ocena ograniczeń przestrzennych oraz weryfikacja zapisów MPZP.</p>
-</div>
-<!-- 2. OZE / PV -->
-<div class="service-card">
-<div class="card-icon">☀️</div>
-<h3 data-i18n="cardOzeTitle">Analizy GIS dla OZE i Fotowoltaiki</h3>
-<p data-i18n="cardOzeDesc">Analizy potencjału solarnego, badania widoczności i oddziaływania krajobrazowego, przesiewanie terenu (site screening) pod farmy PV oraz ocena stref ochronnych.</p>
-</div>
-<!-- 3. Nieruchomości -->
-<div class="service-card">
-<div class="card-icon">🏠</div>
-<h3 data-i18n="cardRETitle">Analizy GIS dla Nieruchomości</h3>
-<p data-i18n="cardREDesc">Raporty atrakcyjności działek, mapy izochron (czasów dojazdu), uzbrojenia terenu i dostępności infrastruktury ułatwiające obrót nieruchomościami.</p>
-</div>
-<!-- 4. Nauka i Archeologia -->
-<div class="service-card">
-<div class="card-icon">🏛️</div>
-<h3 data-i18n="cardSciTitle">GIS dla Nauki i Archeologii</h3>
-<p data-i18n="cardSciDesc">Zaawansowane przetwarzanie danych przestrzennych, cyfrowe modele terenu, detekcja mikrorzeźby oraz identyfikacja obiektów z danych LiDAR do publikacji.</p>
-</div>
-<!-- 5. Automatyzacja B2B -->
-<div class="service-card">
-<div class="card-icon">💼</div>
-<h3 data-i18n="cardB2BTitle">Biznes i Automatyzacja GIS</h3>
-<p data-i18n="cardB2BDesc">Automatyzacja powtarzalnych procesów GIS w Python/ArcPy, tworzenie narzędzi FME oraz dedykowanych aplikacji na platformach ESRI.</p>
-</div>
-<!-- 6. Ochrona Środowiska & ESG -->
-<div class="service-card">
-<div class="card-icon">🌿</div>
-<h3 data-i18n="cardEsgTitle">Ochrona Środowiska i ESG</h3>
-<p data-i18n="cardEsgDesc">Analizy ryzyka powodziowego i suszowego, wyznaczanie stref retencji, analiza miejskich wysp ciepła oraz ocena ryzyk klimatycznych na potrzeby raportowania ESG.</p>
-</div>
-<!-- 7. Geomarketing & Analizy Rynkowe -->
-<div class="service-card">
-<div class="card-icon">🎯</div>
-<h3 data-i18n="cardGeoTitle">Geomarketing i Analizy Rynkowe</h3>
-<p data-i18n="cardGeoDesc">Wyznaczanie stref ciążenia (Catchment Area), analizy demograficzne i przestrzenne nasycenia rynku, wspierające wybór optymalnych lokalizacji dla handlu i usług.</p>
-</div>
-<!-- 8. Routing & Logistyka -->
-<div class="service-card">
-<div class="card-icon">🚚</div>
-<h3 data-i18n="cardRoutingTitle">Routing i Analizy Sieciowe</h3>
-<p data-i18n="cardRoutingDesc">Optymalizacja tras dostaw (VRP), modelowanie kosztów transportu, wyznaczanie stref obsługi (Service Areas) oraz analizy dostępności komunikacyjnej dla łańcuchów dostaw.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="packages" id="pakiety">
-<div class="container">
-<h2 class="section-title" data-i18n="packagesTitle">Location Intelligence – usługi i pakiety</h2>
-<p class="section-subtitle" data-i18n="packagesIntro">Analizy lokalizacji, dostępności, potencjału i sieci przestrzennych wspierające decyzje inwestycyjne i biznesowe.</p>
-<div class="packages-grid">
-<article class="package-card"><div class="package-icon">🏡</div><p class="package-kicker" data-i18n="pkg1Kicker">Nieruchomości i inwestycje</p><h3>Property &amp; Site Intelligence</h3><p data-i18n="pkg1Desc">Analiza działki, nieruchomości lub otoczenia inwestycji, by zrozumieć potencjał lokalizacji i kluczowe uwarunkowania przestrzenne.</p><ul><li data-i18n="pkg1Item1">Otoczenie, infrastruktura i dostępność</li><li data-i18n="pkg1Item2">Ograniczenia, ryzyka i kontekst planistyczny</li><li data-i18n="pkg1Item3">Mapa analityczna i raport z wnioskami</li></ul><p class="package-price" data-i18n="pkg1Price">od 500 zł</p><a class="package-btn" data-i18n="packageCta" data-package="Property &amp; Site Intelligence" href="#kontakt">Zapytaj o wycenę</a></article>
-<article class="package-card"><div class="package-icon">🚶</div><p class="package-kicker" data-i18n="pkg3Kicker">Dostępność i zasięg</p><h3>Accessibility &amp; Catchment Analysis</h3><p data-i18n="pkg3Desc">Analiza dostępności usług, obszarów oddziaływania i potencjalnego rynku w kontekście czasu i odległości podróży.</p><ul><li data-i18n="pkg3Item1">Izochrony i obszary obsługi</li><li data-i18n="pkg3Item2">Dostępność piesza, samochodowa lub transportowa</li><li data-i18n="pkg3Item3">Analiza zasięgu klientów, usług i konkurencji</li></ul><p class="package-price" data-i18n="pkg3Price">od 800 zł</p><a class="package-btn" data-i18n="packageCta" data-package="Accessibility &amp; Catchment Analysis" href="#kontakt">Zapytaj o wycenę</a></article>
-<article class="package-card"><div class="package-icon">📍</div><p class="package-kicker" data-i18n="pkg2Kicker">Dobór lokalizacji</p><h3>Location Suitability Analysis</h3><p data-i18n="pkg2Desc">Ocena i porównanie lokalizacji na podstawie kryteriów, danych przestrzennych, ograniczeń i priorytetów klienta.</p><ul><li data-i18n="pkg2Item1">Dobór kryteriów i analiza wielokryterialna</li><li data-i18n="pkg2Item2">Identyfikacja obszarów odpowiednich i wykluczonych</li><li data-i18n="pkg2Item3">Ranking lub porównanie wariantów</li></ul><p class="package-price" data-i18n="pkg2Price">od 1 000 zł</p><a class="package-btn" data-i18n="packageCta" data-package="Location Suitability Analysis" href="#kontakt">Zapytaj o wycenę</a></article>
-<article class="package-card"><div class="package-icon">🛣️</div><p class="package-kicker" data-i18n="pkg4Kicker">Sieci i optymalizacja</p><h3>Network &amp; Spatial Optimization</h3><p data-i18n="pkg4Desc">Analiza sieci i przestrzeni wspierająca logistykę, planowanie tras i rozmieszczenie zasobów.</p><ul><li data-i18n="pkg4Item1">Routing i analiza sieci transportowych</li><li data-i18n="pkg4Item2">Optymalizacja tras, punktów i lokalizacji</li><li data-i18n="pkg4Item3">Modelowanie wariantów i rekomendacje</li></ul><p class="package-price" data-i18n="pkg4Price">od 1 200 zł</p><a class="package-btn" data-i18n="packageCta" data-package="Network &amp; Spatial Optimization" href="#kontakt">Zapytaj o wycenę</a></article></div>
-<div class="packages-note">
-<strong data-i18n="packagesNoteTitle">Potrzebujesz analizy dopasowanej do konkretnego problemu?</strong>
-<p data-i18n="packagesNoteText">Zakres, dane wejściowe, metody i rezultat dobieram do celu projektu. Ceny są orientacyjne — ostateczna wycena i termin zależą od dostępności danych, skali i złożoności analizy.</p>
-<p data-i18n="packagesLegal">Analizy mają charakter wspierający decyzje i nie zastępują specjalistycznych opinii prawnych, urbanistycznych, finansowych ani technicznych, jeśli są wymagane.</p>
-</div>
-</div>
-</section>
-<section class="why-us" id="dlaczego">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionWhyTitle">Dlaczego Genius Loci?</h2>
-<p class="section-subtitle" data-i18n="whySubtitle">Łączę wiedzę geograficzną, analizę danych przestrzennych i technologie GIS, aby przekładać złożone dane na użyteczne informacje.</p>
-<div class="why-grid">
-<!-- Karta 1 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
-</div>
-<h3 data-i18n="why1Title">Specjalistyczna wiedza GIS</h3>
-<p data-i18n="why1Desc">Analizy przestrzenne, modelowanie terenu, dane LiDAR, analizy sieciowe i automatyzacja procesów GIS.</p>
-</div>
-<!-- Karta 2 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
-</div>
-<h3 data-i18n="why2Title">Doświadczenie projektowe</h3>
-<p data-i18n="why2Desc">Praca z rzeczywistymi danymi przestrzennymi i projektami wymagającymi dokładności, powtarzalności oraz kontroli jakości.</p>
-</div>
-<!-- Karta 3 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>
-</div>
-<h3 data-i18n="why3Title">Technologie i automatyzacja</h3>
-<p data-i18n="why3Desc">Python, ArcGIS, FME i narzędzia geospatial pozwalające automatyzować powtarzalne zadania i tworzyć dedykowane rozwiązania.</p>
-</div>
-<!-- Karta 4 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-</div>
-<h3 data-i18n="why4Title">Dane, które wspierają decyzje</h3>
-<p data-i18n="why4Desc">Nie chodzi tylko o stworzenie mapy. Celem analizy jest dostarczenie informacji, które pomagają lepiej ocenić lokalizację, ryzyko lub potencjał projektu.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- SEKCJA: JAK WYGLĄDA WSPÓŁPRACA -->
-<section class="process process-dark" id="proces">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionProcessTitle">Jak wygląda współpraca?</h2>
-<p class="section-subtitle" data-i18n="processSubtitle">Od określenia problemu do gotowego wyniku analizy.</p>
-<div class="process-timeline">
-<!-- Krok 1 -->
-<div class="process-step-card">
-<div class="step-badge">01</div>
-<h3 data-i18n="process1Title">Określenie problemu</h3>
-<p data-i18n="process1Desc">Ustalamy cel projektu, zakres analizy oraz oczekiwany rezultat.</p>
-</div>
-<!-- Krok 2 -->
-<div class="process-step-card">
-<div class="step-badge">02</div>
-<h3 data-i18n="process2Title">Dane i metodologia</h3>
-<p data-i18n="process2Desc">Dobieram odpowiednie dane przestrzenne oraz metody analizy.</p>
-</div>
-<!-- Krok 3 -->
-<div class="process-step-card">
-<div class="step-badge">03</div>
-<h3 data-i18n="process3Title">Analiza GIS</h3>
-<p data-i18n="process3Desc">Wykonuję analizę, modelowanie przestrzenne lub automatyzację procesu.</p>
-</div>
-<!-- Krok 4 -->
-<div class="process-step-card">
-<div class="step-badge">04</div>
-<h3 data-i18n="process4Title">Wynik i rekomendacje</h3>
-<p data-i18n="process4Desc">Otrzymujesz mapę, raport, aplikację lub inne rozwiązanie dopasowane do projektu.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="portfolio" id="portfolio">
-<div class="container">
-<h2 data-i18n="sectionPortfolioTitle">Przykładowe analizy przestrzenne GIS</h2>
-<p class="section-subtitle" data-i18n="portfolioSubtitle">Interaktywne realizacje pokazujące możliwości analiz przestrzennych, modelowania terenu, analiz dostępności i analiz sieciowych.</p>
-<div class="map-grid">
-<!-- 1. Analiza potencjału działki -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="maps/dzialka/mapa1.html?lang=pl" title="Analiza potencjału działki" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port1Title">Analiza potencjału i zagrożeń działki</h3>
-<p data-i18n="port1Desc">Ocena odległości do infrastruktury, uzbrojenia terenu oraz analiza zagrożeń (strefy zalewowe, osuwiskowe).</p>
-</div>
-</div>
-<!-- 2. Analiza widoczności farmy PV -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="maps/viewshed-pv/mapa2.html?lang=pl" title="Analiza widoczności OZE" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port2Title">Analiza widoczności (Viewshed) dla OZE</h3>
-<p data-i18n="port2Desc">Modelowanie oddziaływania krajobrazowego i widoczności projektowanej farmy fotowoltaicznej z otaczających terenów.</p>
-</div>
-</div>
-<!-- 3. Mapa izochron -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="maps/izochrony/mapa3.html?lang=pl" title="Mapa izochron czasów dojazdu" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port3Title">Mapa izochron – Dostępność czasowa</h3>
-<p data-i18n="port3Desc">Analiza stref czasu dojazdu (samochodem, pieszo, transportem publicznym) z wybranej nieruchomości.</p>
-</div>
-</div>
-<!-- 4. Serwis routingowy dla nauki -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="maps/routing/mapa4.html?lang=pl" title="Serwis routingowy" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port4Title">Serwis routingowy dla danych badawczych</h3>
-<p data-i18n="port4Desc">Zaawansowana analiza sieciowa i optymalizacja tras dla projektów naukowych, historycznych oraz logistycznych.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Sekcja: Kontakt -->
-<section class="contact" id="kontakt">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionContactTitle">Skontaktuj się ze mną</h2>
-<p class="contact-subtitle" data-i18n="contactSubtitle">Szukasz wsparcia przy analizie przestrzennej lub automatyzacji procesów GIS?</p>
-<p aria-live="polite" class="selected-package" hidden="" id="selected-package"></p>
-<div class="contact-info">
-<div class="contact-item">
-<span class="icon">📧</span>
-<span class="label">Email:</span>
-<a href="mailto:geniuslocids@gmail.com" id="contact-email">geniuslocids@gmail.com</a>
-</div>
-<div class="contact-item">
-<span class="icon">💼</span>
-<span class="label">LinkedIn:</span>
-<a data-i18n="contactLinkedin" href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/" target="_blank">Zobacz mój profil</a>
-</div>
-<div class="contact-item">
-<span class="icon">📍</span>
-<span class="label">Google:</span>
-<a data-i18n="contactGoogle" href="https://share.google/nWn5eW4aRGr3lkeRw" target="_blank">Profil Firmowy</a>
-</div>
-</div>
-</div>
-</section>
-<footer>
-<div class="container">
-<p>© <span id="year"></span> <span data-i18n="footerRights">Genius Loci - Analizy Przestrzenne. Wszelkie prawa zastrzeżone.</span></p>
-</div>
-</footer>
-<script src="js/script.js"></script>
-</body>
-</html>
+<div class="row"><a class="btn" href="https://danielsobczynski.github.io/viae-palaestinae/">Otwórz atlas ↗︎</a><a class="textlink" href="viae-palaestinae/">Poznaj projekt →</a></div>
+<small>Python · GDAL · JavaScript · Leaflet · SRTM</small></div>
+<div><figure class="gr-showcase-figure"><a href="viae-palaestinae/"><img src="assets/viae/Gaza.jpg" width="1600" height="900" alt="Mapa trasy z Jerozolimy do Gazy z profilem wysokości i czasem marszu" decoding="async" loading="lazy"></a><figcaption>Jerozolima – Gaza · 92,65 km · 23 godz. 41 min marszu według modelu</figcaption></figure><dl class="gr-metrics"><div><dt>Drogi</dt><dd>111</dd></div><div><dt>Odcinki źródłowe</dt><dd>387</dd></div><div><dt>Stanowiska</dt><dd>8 524</dd></div></dl></div></article></section><section class="wrap block" id="uslugi"><div class="heading"><span>02</span><h2>Kompetencje</h2></div><div class="expert"><article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4m0 16h17M8 16v-5m5 5V6m5 10V9"/></svg><h3>Analizy lokalizacji</h3><p>Porównuję zasięg placówek, rozmieszczenie klientów i konkurencji.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h11a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h11M3 3h4v4H3zM17 17h4v4h-4z"/></svg><h3>Transport i mobilność</h3><p>Modeluję podróże od drzwi do drzwi z uwzględnieniem przesiadek i oczekiwania.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M6 9v12h12V9M10 21v-7h4v7"/></svg><h3>Nieruchomości i inwestycje</h3><p>Sprawdzam chłonność działek, ustalenia MPZP i dostęp do infrastruktury.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M1 20L9 5l5 9 3-5 6 11zM6 11l3 2 3-2"/></svg><h3>Środowisko i rzeźba terenu</h3><p>Z danych LiDAR wyznaczam pola widoczności i oceniam potencjał instalacji słonecznych.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg><h3>Automatyzacja GIS</h3><p>Buduję narzędzia do kontroli danych, przetwarzania warstw i publikowania map.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-6 10 6zM5 12v6m7-6v6m7-6v6M2 21h20"/></svg><h3>Nauka i archeologia</h3><p>Rekonstruuję historyczne sieci dróg i badam wpływ terenu na czas podróży.</p></article>
+</div><div class="stack"><b>Technologie</b>Python · GeoPandas · SciPy · DuckDB · PostGIS · QGIS · ArcGIS Pro · FME · MapLibre GL JS · Leaflet</div></section>
+<section class="wrap block" id="portfolio"><div class="heading"><span>03</span><h2>Galeria analiz</h2></div><div class="gallery"><a href="maps/dzialka/mapa1.html?lang=pl"><span>01</span> Otoczenie działki <b>↗︎</b></a><a href="maps/viewshed-pv/mapa2.html?lang=pl"><span>02</span> Widoczność farmy PV <b>↗︎</b></a><a href="maps/izochrony/mapa3.html?lang=pl"><span>03</span> Izochrony dojazdu <b>↗︎</b></a><a href="maps/routing/mapa4.html?lang=pl"><span>04</span> Trasy badawcze <b>↗︎</b></a></div></section>
+<section class="bio" id="dlaczego"><div class="wrap block"><div class="heading"><span>04</span><h2>O mnie</h2></div>
+<div class="split"><div><h3>Daniel Sobczyński</h3><p>Geospatial Data Scientist &amp; GIS Engineer</p>
+<div class="row"><a class="textlink" href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/">LinkedIn ↗︎</a><a class="textlink" href="https://github.com/DanielSobczynski">GitHub ↗︎</a></div></div>
+<div><p>Łączę geoinformatykę z archeologią. W pracy dla klientów zagranicznych automatyzowałem przetwarzanie danych GIS. Na Uniwersytecie Jagiellońskim badałem, jak ukształtowanie terenu wpływało na przebieg dawnych szlaków. Dziś podobne metody stosuję do analizy transportu w Krakowie.</p>
+<ul><li>Magister GIS · Uniwersytet Jagielloński</li><li>Inżynier geoinformatyki · AGH</li><li>Esri ArcGIS Pro Associate</li></ul></div></div></div></section>
+<section class="wrap block" id="pakiety"><div class="heading"><span>05</span><h2>Usługi i ceny</h2></div>
+<p>Wybierz zakres analizy, aby sprawdzić, co obejmuje wycena.</p><details><summary>Nieruchomości i inwestycje<small>od 500 zł</small></summary>
+<div class="split"><div><p>Analiza działki, nieruchomości lub otoczenia inwestycji, by zrozumieć potencjał lokalizacji i kluczowe uwarunkowania przestrzenne.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Nieruchomo%C5%9Bci%20i%20inwestycje">Zapytaj o wycenę ↗︎</a></div><ul><li data-i18n="pkg1Item1">Otoczenie, infrastruktura i dostępność</li><li data-i18n="pkg1Item2">Ograniczenia, ryzyka i kontekst planistyczny</li><li data-i18n="pkg1Item3">Mapa analityczna i raport z wnioskami</li></ul></div></details><details><summary>Dostępność i zasięg<small>od 800 zł</small></summary>
+<div class="split"><div><p>Analiza dostępności usług, obszarów oddziaływania i potencjalnego rynku w kontekście czasu i odległości podróży.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Dost%C4%99pno%C5%9B%C4%87%20i%20zasi%C4%99g">Zapytaj o wycenę ↗︎</a></div><ul><li data-i18n="pkg3Item1">Izochrony i obszary obsługi</li><li data-i18n="pkg3Item2">Dostępność piesza, samochodowa lub transportowa</li><li data-i18n="pkg3Item3">Analiza zasięgu klientów, usług i konkurencji</li></ul></div></details><details><summary>Dobór lokalizacji<small>od 1 000 zł</small></summary>
+<div class="split"><div><p>Ocena i porównanie lokalizacji na podstawie kryteriów, danych przestrzennych, ograniczeń i priorytetów klienta.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Dob%C3%B3r%20lokalizacji">Zapytaj o wycenę ↗︎</a></div><ul><li data-i18n="pkg2Item1">Dobór kryteriów i analiza wielokryterialna</li><li data-i18n="pkg2Item2">Identyfikacja obszarów odpowiednich i wykluczonych</li><li data-i18n="pkg2Item3">Ranking lub porównanie wariantów</li></ul></div></details><details><summary>Sieci i optymalizacja<small>od 1 200 zł</small></summary>
+<div class="split"><div><p>Analiza sieci i przestrzeni wspierająca logistykę, planowanie tras i rozmieszczenie zasobów.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Sieci%20i%20optymalizacja">Zapytaj o wycenę ↗︎</a></div><ul><li data-i18n="pkg4Item1">Routing i analiza sieci transportowych</li><li data-i18n="pkg4Item2">Optymalizacja tras, punktów i lokalizacji</li><li data-i18n="pkg4Item3">Modelowanie wariantów i rekomendacje</li></ul></div></details><p id="proces">Po rozmowie o celu analizy sprawdzam dostępność danych i potwierdzam cenę oraz termin. Wyniki przekazuję w uzgodnionej formie mapy, raportu lub aplikacji.</p></section>
+<section class="wrap block" id="kontakt"><div class="heading"><span>06</span><h2>Porozmawiajmy o projekcie</h2></div>
+<div class="row"><a class="btn" href="mailto:geniuslocids@gmail.com">geniuslocids@gmail.com ↗︎</a><a class="textlink" href="https://share.google/nWn5eW4aRGr3lkeRw">Profil firmy w Google ↗︎</a></div></section></main>
+<footer class="end"><div class="wrap"><a href="./">© Genius Loci · Daniel Sobczyński</a><a href="https://github.com/DanielSobczynski">GitHub ↗︎</a><a href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/">LinkedIn ↗︎</a><a href="mailto:geniuslocids@gmail.com">geniuslocids@gmail.com</a><a href="#home">Do góry ↑</a></div></footer></body></html>

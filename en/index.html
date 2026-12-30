@@ -1,353 +1,89 @@
-<!DOCTYPE html>
-
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
 <!-- SEO -->
-<title>Location Intelligence | Real Estate &amp; Business | Genius Loci</title>
-<meta content="Genius Loci – Location Intelligence consultancy for real estate, business and infrastructure. Site selection, spatial analysis, accessibility, network analysis and decision support." name="description"/>
-<link href="https://danielsobczynski.github.io/GeniusLoci/en/" rel="canonical"/>
-<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="pl" rel="alternate"/>
-<link href="https://danielsobczynski.github.io/GeniusLoci/en/" hreflang="en" rel="alternate"/>
-<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="x-default" rel="alternate"/>
+<link href="https://danielsobczynski.github.io/GeniusLoci/en/" rel="canonical">
+<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="pl" rel="alternate">
+<link href="https://danielsobczynski.github.io/GeniusLoci/en/" hreflang="en" rel="alternate">
+<link href="https://danielsobczynski.github.io/GeniusLoci/" hreflang="x-default" rel="alternate">
 <!-- Google Search Console -->
-<meta content="ZsCrEOehFnZU1zxA1leEuqWq3y1N7Se_gf2u3YqV1os" name="google-site-verification"/>
+<meta content="ZsCrEOehFnZU1zxA1leEuqWq3y1N7Se_gf2u3YqV1os" name="google-site-verification">
 <!-- Open Graph -->
-<meta content="website" property="og:type"/>
-<meta content="Genius Loci" property="og:site_name"/>
-<meta content="en_US" property="og:locale"/>
-<meta content="Location Intelligence | Genius Loci" property="og:title"/>
-<meta content="Location Intelligence for real estate and business – property assessment, site selection, accessibility, catchment analysis and spatial optimization." property="og:description"/>
-<meta content="https://danielsobczynski.github.io/GeniusLoci/en/" property="og:url"/>
-<meta content="https://danielsobczynski.github.io/GeniusLoci/assets/og-image.jpg" property="og:image"/>
-<meta content="Genius Loci – spatial analytics" property="og:image:alt"/>
+<meta content="website" property="og:type">
+<meta content="Genius Loci" property="og:site_name">
+<meta content="en_US" property="og:locale">
+<meta content="https://danielsobczynski.github.io/GeniusLoci/en/" property="og:url">
+<meta content="https://danielsobczynski.github.io/GeniusLoci/assets/og-image.jpg" property="og:image">
+
 <!-- Favicon -->
-<link href="../assets/favicon.png" rel="icon" type="image/png"/>
+<link href="../assets/favicon.png" rel="icon" type="image/png">
 <!-- Appearance -->
-<meta content="#F4F0E8" name="theme-color"/>
+<meta content="#F4F0E8" name="theme-color">
 <!-- Styles -->
-<link href="../css/style.css" rel="stylesheet"/>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
 <!-- Structured Data -->
-<script type="application/ld+json">{
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    "name": "Genius Loci",
-    "url": "https://danielsobczynski.github.io/GeniusLoci/",
-    "description": "Specialized GIS consultancy and spatial analysis for real estate and business.",
-    "areaServed": {
-        "@type": "Country",
-        "name": "Poland"
-    },
-    "serviceType": [
-        "GIS spatial analysis",
-        "Property site analysis",
-        "Investment potential analysis",
-        "Location analysis",
-        "Maps and spatial visualization",
-        "GIS automation"
-    ],
-    "founder": {
-        "@type": "Person",
-        "name": "Daniel Sobczyński"
-    }
-}</script>
-<link href="../css/georoute.css" rel="stylesheet">
-<link rel="stylesheet" href="../css/transport.css">
+<title>Genius Loci | Geospatial Data Science Studio · Daniel Sobczyński</title>
+<meta name="description" content="Daniel Sobczyński. Transport modelling, location intelligence, historical GIS and interactive maps. Based in Kraków and available remotely."><meta property="og:title" content="Genius Loci · Geospatial Data Science Studio"><meta property="og:description" content="Daniel Sobczyński. Transport modelling, location intelligence, historical GIS and interactive maps. Based in Kraków and available remotely.">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Genius Loci", "url": "https://danielsobczynski.github.io/GeniusLoci/en/", "description": "Daniel Sobczyński. Transport modelling, location intelligence, historical GIS and interactive maps. Based in Kraków and available remotely.", "founder": {"@type": "Person", "name": "Daniel Sobczyński", "sameAs": ["https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/", "https://github.com/DanielSobczynski"]}, "email": "geniuslocids@gmail.com"}</script>
+<link rel="stylesheet" href="../css/studio.css"><script defer src="../js/studio.js"></script>
 </head>
-<body>
-<nav class="navbar">
-<div class="container nav-container">
-<a class="logo-link" href="#home">
-<!-- Wykorzystanie Twojego logo w nawigacji -->
-<img alt="Genius Loci Logo" class="logo-img" src="../assets/logo.png"/>
-<span class="logo-text">Genius Loci</span>
-</a>
-<ul class="nav-links">
-<li><a class="nav-georoute" href="#projects">WebGIS projects</a></li>
-<li><a data-i18n="navServices" href="#uslugi">Services</a></li>
-<li><a data-i18n="navPackages" href="#pakiety">Packages</a></li>
-<li><a data-i18n="navWhy" href="#dlaczego">Why Me?</a></li>
-<li><a data-i18n="navPortfolio" href="#portfolio">Portfolio</a></li>
-<li><a data-i18n="navContact" href="#kontakt">Contact</a></li>
-</ul>
-<div class="lang-switch">
-<a class="lang-btn" href="../" hreflang="pl" id="btn-pl" lang="pl">PL</a>
-<span>|</span>
-<a class="lang-btn active" href="./" hreflang="en" id="btn-en" lang="en">EN</a>
-</div>
-</div>
-</nav>
-<header class="hero" id="home">
-<div class="container">
-<p class="hero-subtitle" data-i18n="heroSubtitle">Specialized GIS Consultancy</p>
-<h1 data-i18n="heroTitle">GIS Spatial Analysis for Real Estate and Business</h1>
-<p data-i18n="heroDesc">The spirit of a place revealed through data. Spatial analysis, visualization, terrain modeling, and data processing automation for business, research, and real estate.</p>
-<a class="btn" data-i18n="heroBtn" href="#kontakt">Let's discuss your project</a>
-<a class="btn gr-hero-link" href="#projects">Explore WebGIS projects</a>
-</div>
-</header>
-<section class="gr-showcase" id="projects" aria-label="WebGIS projects">
-<div class="container ta-feature">
-<article class="gr-showcase-panel" id="transport" aria-labelledby="transport-title">
-<div class="gr-showcase-text">
-<p class="gr-project-kicker">Public transport · Kraków</p>
-<h2 id="transport-title"><a href="transport-analyzer/">Transport Analyzer</a></h2>
-<p class="gr-showcase-tagline">How far can you travel from Tyniec in an hour?</p>
+<body id="home"><a class="skip" href="#content">Skip to content</a>
+<nav class="top"><div class="wrap bar">
+<a class="brand" href="./"><img width="44" height="44" src="../assets/logo.png" alt="">Genius Loci</a>
+<div id="links"><a href="#projects">Projects</a><a href="#uslugi">Expertise</a><a href="#dlaczego">About</a><a href="#pakiety">Services</a><a href="#kontakt">Contact</a></div><div class="langs"><a lang="pl" hreflang="pl" href="../">PL</a><a lang="en" hreflang="en" class="active" aria-current="page" href="./">EN</a></div>
+<button id="menu" aria-expanded="false" aria-controls="links">Menu ☰</button></div></nav>
+<main id="content">
+<header class="cover"><div class="wrap"><div class="intro">
+<p class="label"><i></i>Geospatial Data Science Studio</p>
+<h1>Geospatial data science<br>and <em>network modelling</em></h1>
+<p>I build transport models and interactive maps to help people choose business locations, measure access to services and reconstruct historical routes.</p>
+<div class="row"><a class="btn" href="#projects">Explore projects ↓</a><a class="textlink" href="#kontakt">Get in touch ↗︎</a></div>
+</div><div class="terrain" aria-hidden="true"></div></div></header>
+<div class="wrap byline"><span>Daniel Sobczyński · Kraków, Poland</span><em>The spirit of a place revealed through data.</em></div>
+<section class="wrap block" id="projects"><div class="heading"><span>01</span><h2>Selected projects</h2></div>
+<article class="feature" id="transport"><div>
+<p class="label">Public transport · Kraków</p>
+<h3><a href="transport-analyzer/">Transport Analyzer</a></h3>
+<strong>How far can you travel from Tyniec in an hour?</strong>
 <p>Start in Tyniec, Pychowice or Stary Kleparz. Compare how many places you can reach on foot, by bus and by tram at different times of day. Travel times include walking, waiting and transfers.</p>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗</a><a class="gr-button gr-button-ghost" href="transport-analyzer/">Explore project →</a></div>
-<p class="gr-tech-line">Python · GTFS · CSA · DuckDB · MapLibre GL JS</p></div>
-<figure class="gr-showcase-figure"><a href="transport-analyzer/"><img src="../assets/transport/tyniec.webp" width="2048" height="1147" alt="Travel times from Tyniec at 07:30 on 25 December. The hour-long travel zone contains 14,248 residents." decoding="async"></a><figcaption>Tyniec · 25 December 2026 · 07:30 · 60 min · © OpenStreetMap contributors</figcaption></figure>
-</article></div>
-<div class="container project-pair">
-<article class="gr-showcase-panel" id="georoute" aria-labelledby="georoute-title">
-<div class="gr-showcase-text">
-<p class="gr-project-kicker">Location Intelligence · Kraków</p>
-<h2 id="georoute-title"><a href="georoute-intelligence/">GeoRoute Intelligence</a></h2>
-<p class="gr-showcase-tagline">Where should the next service location open?</p>
+<div class="row"><a class="btn" href="https://danielsobczynski.github.io/transport-analyzer/">Open map ↗︎</a><a class="textlink" href="transport-analyzer/">Case study →</a></div>
+<small>Python · GTFS · CSA · DuckDB · MapLibre GL JS</small></div>
+<div><figure class="gr-showcase-figure"><a href="transport-analyzer/"><img src="../assets/transport/tyniec.webp" width="2048" height="1147" alt="Travel times from Tyniec at 07:30 on 25 December. The hour-long travel zone contains 14,248 residents." decoding="async" loading="lazy"></a><figcaption>Tyniec · 25 December 2026 · 07:30 · 60 min · © OpenStreetMap contributors</figcaption></figure><dl><div><dt>Walking network nodes</dt><dd>920,026</dd></div><div><dt>Served stops</dt><dd>3,678</dd></div><div><dt>Accessibility samples</dt><dd>9,264</dd></div></dl></div></article>
+<article class="feature" id="georoute"><div>
+<p class="label">Location Intelligence · Kraków</p>
+<h3><a href="georoute-intelligence/">GeoRoute Intelligence</a></h3>
+<strong>Where should the next service location open?</strong>
 <p>Compare three locations in Kraków. See how many residents can reach each one within a chosen driving time and how many competitors operate nearby.</p>
-</div>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="georoute-intelligence/#demo">Try the demo <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="georoute-intelligence/" aria-label="Explore project GeoRoute Intelligence">Explore project</a></div>
-<figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Explore the project"><img src="../assets/georoute/assessment.webp" alt="Application screenshot with map, catchment areas and location ranking" width="2048" height="1150" decoding="async"></a><figcaption>Example for a different location · Map © OpenStreetMap contributors</figcaption></figure>
-<dl class="gr-metrics"><div><dt>Directed road edges</dt><dd>47,886</dd></div><div><dt>Residents in analysis extent</dt><dd>1.16m</dd></div><div><dt>Population grid resolution</dt><dd>125 m</dd></div></dl>
-<p class="gr-tech-line">Python · NetworkX · PostGIS · FastAPI · Leaflet</p>
-</article>
-<article class="gr-showcase-panel" id="viae" aria-labelledby="viae-title">
-<div class="gr-showcase-text">
-<p class="gr-project-kicker">Historical GIS · Palestine</p>
-<h2 id="viae-title"><a href="viae-palaestinae/">Viae Palaestinae</a></h2>
-<p class="gr-showcase-tagline">How long did it take to walk from Jerusalem to Jericho?</p>
+<div class="row"><a class="btn" href="georoute-intelligence/#demo">Try demo →</a><a class="textlink" href="georoute-intelligence/">Case study →</a></div>
+<small>Python · NetworkX · PostGIS · FastAPI · Leaflet</small></div>
+<div><figure class="gr-showcase-figure"><a href="georoute-intelligence/" aria-label="Explore the project"><img src="../assets/georoute/assessment.webp" alt="Application screenshot with map, catchment areas and location ranking" width="2048" height="1150" decoding="async" loading="lazy"></a><figcaption>Example for a different location · Map © OpenStreetMap contributors</figcaption></figure><dl class="gr-metrics"><div><dt>Directed road edges</dt><dd>47,886</dd></div><div><dt>Residents in analysis extent</dt><dd>1.16m</dd></div><div><dt>Population grid resolution</dt><dd>125 m</dd></div></dl></div></article>
+<article class="feature" id="viae"><div>
+<p class="label">Historical GIS · Palestine</p>
+<h3><a href="viae-palaestinae/">Viae Palaestinae</a></h3>
+<strong>How long did it take to walk from Jerusalem to Jericho?</strong>
 <p>Plan a journey along reconstructed roads in the kingdom of Herod the Great. Compare walking times in both directions and explore archaeological sites along the way.</p>
-</div>
-<div class="gr-actions"><a class="gr-button gr-button-light" href="https://danielsobczynski.github.io/viae-palaestinae/">Open atlas <span aria-hidden="true">→</span></a><a class="gr-button gr-button-ghost" href="viae-palaestinae/" aria-label="Explore project Viae Palaestinae">Explore project</a></div>
-<figure class="gr-showcase-figure"><a href="viae-palaestinae/"><img src="../assets/viae/Gaza.jpg" width="1600" height="900" alt="Route from Jerusalem to Gaza with an elevation profile and estimated walking time" decoding="async"></a><figcaption>Jerusalem to Gaza · 92.65 km · 23 h 41 min of modelled walking time</figcaption></figure>
-<dl class="gr-metrics"><div><dt>Roads</dt><dd>111</dd></div><div><dt>Source sections</dt><dd>387</dd></div><div><dt>Sites</dt><dd>8,524</dd></div></dl>
-<p class="gr-tech-line">Python · GDAL · JavaScript · Leaflet · SRTM</p>
-</article>
-</div></section>
-<section class="services" id="uslugi">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionServicesTitle">GIS Spatial Analysis Services</h2>
-<div class="services-grid">
-<!-- 1. Deweloperzy -->
-<div class="service-card">
-<div class="card-icon">🏗️</div>
-<h3 data-i18n="cardDevTitle">GIS Analysis for Developers &amp; Investors</h3>
-<p data-i18n="cardDevDesc">Site capacity analysis, terrain optimization based on LiDAR/DEM data, spatial constraint evaluation, and zoning plan verification.</p>
-</div>
-<!-- 2. OZE / PV -->
-<div class="service-card">
-<div class="card-icon">☀️</div>
-<h3 data-i18n="cardOzeTitle">GIS Analysis for Renewable Energy &amp; Solar PV</h3>
-<p data-i18n="cardOzeDesc">Solar potential assessment, visibility and landscape impact analysis, PV site screening, and environmental constraint mapping.</p>
-</div>
-<!-- 3. Nieruchomości -->
-<div class="service-card">
-<div class="card-icon">🏠</div>
-<h3 data-i18n="cardRETitle">GIS Analysis for Real Estate</h3>
-<p data-i18n="cardREDesc">Property attractiveness reports, isochrone travel-time mapping, utility availability, and infrastructure analysis to support real estate transactions.</p>
-</div>
-<!-- 4. Nauka i Archeologia -->
-<div class="service-card">
-<div class="card-icon">🏛️</div>
-<h3 data-i18n="cardSciTitle">GIS for Science &amp; Archaeology</h3>
-<p data-i18n="cardSciDesc">Advanced spatial data processing, digital elevation models, micro-relief detection, and LiDAR-based feature identification for research and publications.</p>
-</div>
-<!-- 5. Automatyzacja B2B -->
-<div class="service-card">
-<div class="card-icon">💼</div>
-<h3 data-i18n="cardB2BTitle">Business &amp; GIS Automation</h3>
-<p data-i18n="cardB2BDesc">Automation of repetitive GIS workflows in Python/ArcPy, FME tools, and custom spatial application development on ESRI platforms.</p>
-</div>
-<!-- 6. Ochrona Środowiska & ESG -->
-<div class="service-card">
-<div class="card-icon">🌿</div>
-<h3 data-i18n="cardEsgTitle">Environment &amp; ESG Analytics</h3>
-<p data-i18n="cardEsgDesc">Flood and drought risk analysis, retention zone mapping, urban heat island assessment, and climate risk evaluation for ESG reporting.</p>
-</div>
-<!-- 7. Geomarketing & Analizy Rynkowe -->
-<div class="service-card">
-<div class="card-icon">🎯</div>
-<h3 data-i18n="cardGeoTitle">Geomarketing &amp; Market Analysis</h3>
-<p data-i18n="cardGeoDesc">Catchment area delineation, spatial demographic analysis, and market saturation assessment to support retail and service location planning.</p>
-</div>
-<!-- 8. Routing & Logistyka -->
-<div class="service-card">
-<div class="card-icon">🚚</div>
-<h3 data-i18n="cardRoutingTitle">Routing &amp; Network Analysis</h3>
-<p data-i18n="cardRoutingDesc">Delivery route optimization (VRP), transportation cost modeling, service area generation, and accessibility analysis for supply chains.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="packages" id="pakiety">
-<div class="container">
-<h2 class="section-title" data-i18n="packagesTitle">Location Intelligence – services &amp; packages</h2>
-<p class="section-subtitle" data-i18n="packagesIntro">Location, accessibility, suitability, and spatial network analysis to support investment and business decisions.</p>
-<div class="packages-grid">
-<article class="package-card"><div class="package-icon">🏡</div><p class="package-kicker" data-i18n="pkg1Kicker">Real Estate &amp; Investment</p><h3>Property &amp; Site Intelligence</h3><p data-i18n="pkg1Desc">Assess a plot, property, or investment surroundings to understand location potential and key spatial factors.</p><ul><li data-i18n="pkg1Item1">Surroundings, infrastructure, and accessibility</li><li data-i18n="pkg1Item2">Constraints, risks, and planning context</li><li data-i18n="pkg1Item3">Analytical map and findings report</li></ul><p class="package-price" data-i18n="pkg1Price">from PLN 500</p><a class="package-btn" data-i18n="packageCta" data-package="Property &amp; Site Intelligence" href="#kontakt">Request a quote</a></article>
-<article class="package-card"><div class="package-icon">🚶</div><p class="package-kicker" data-i18n="pkg3Kicker">Accessibility &amp; Catchments</p><h3>Accessibility &amp; Catchment Analysis</h3><p data-i18n="pkg3Desc">Assess service accessibility, catchment areas, and market reach based on travel time and distance.</p><ul><li data-i18n="pkg3Item1">Isochrones and service areas</li><li data-i18n="pkg3Item2">Walking, driving, or transit accessibility</li><li data-i18n="pkg3Item3">Customer, service, and competitor catchments</li></ul><p class="package-price" data-i18n="pkg3Price">from PLN 800</p><a class="package-btn" data-i18n="packageCta" data-package="Accessibility &amp; Catchment Analysis" href="#kontakt">Request a quote</a></article>
-<article class="package-card"><div class="package-icon">📍</div><p class="package-kicker" data-i18n="pkg2Kicker">Site Selection</p><h3>Location Suitability Analysis</h3><p data-i18n="pkg2Desc">Assess and compare locations based on criteria, spatial data, constraints, and client priorities.</p><ul><li data-i18n="pkg2Item1">Criteria definition and multi-criteria analysis</li><li data-i18n="pkg2Item2">Identifying suitable and excluded areas</li><li data-i18n="pkg2Item3">Ranking or comparing alternatives</li></ul><p class="package-price" data-i18n="pkg2Price">from PLN 1,000</p><a class="package-btn" data-i18n="packageCta" data-package="Location Suitability Analysis" href="#kontakt">Request a quote</a></article>
-<article class="package-card"><div class="package-icon">🛣️</div><p class="package-kicker" data-i18n="pkg4Kicker">Networks &amp; Optimization</p><h3>Network &amp; Spatial Optimization</h3><p data-i18n="pkg4Desc">Network and spatial analysis for logistics, route planning, and resource allocation.</p><ul><li data-i18n="pkg4Item1">Routing and transport network analysis</li><li data-i18n="pkg4Item2">Route, facility, and location optimization</li><li data-i18n="pkg4Item3">Scenario modelling and recommendations</li></ul><p class="package-price" data-i18n="pkg4Price">from PLN 1,200</p><a class="package-btn" data-i18n="packageCta" data-package="Network &amp; Spatial Optimization" href="#kontakt">Request a quote</a></article></div>
-<div class="packages-note">
-<strong data-i18n="packagesNoteTitle">Need an analysis tailored to a specific challenge?</strong>
-<p data-i18n="packagesNoteText">I tailor scope, input data, methods, and deliverables to your project objectives. Prices are indicative; the final quote and timeline depend on data availability, scale, and analytical complexity.</p>
-<p data-i18n="packagesLegal">Analyses support decision-making and do not replace specialist legal, planning, financial, or technical advice where required.</p>
-</div>
-</div>
-</section>
-<section class="why-us" id="dlaczego">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionWhyTitle">Why Genius Loci?</h2>
-<p class="section-subtitle" data-i18n="whySubtitle">I combine geographic knowledge, spatial data analysis, and GIS technologies to turn complex data into useful information.</p>
-<div class="why-grid">
-<!-- Karta 1 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path></svg>
-</div>
-<h3 data-i18n="why1Title">Specialized GIS Expertise</h3>
-<p data-i18n="why1Desc">Spatial analysis, terrain modeling, LiDAR data, network analysis, and GIS workflow automation.</p>
-</div>
-<!-- Karta 2 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><path d="M12 8v8M8 12h8"></path></svg>
-</div>
-<h3 data-i18n="why2Title">Project Experience</h3>
-<p data-i18n="why2Desc">Experience working with real-world spatial data and projects requiring accuracy, repeatability, and quality control.</p>
-</div>
-<!-- Karta 3 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><path d="M12 19l7-7 3 3-7 7-3-3z"></path><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path></svg>
-</div>
-<h3 data-i18n="why3Title">Technology &amp; Automation</h3>
-<p data-i18n="why3Desc">Python, ArcGIS, FME, and geospatial tools for automating repetitive tasks and building dedicated solutions.</p>
-</div>
-<!-- Karta 4 -->
-<div class="why-card">
-<div class="why-icon">
-<svg fill="none" height="24" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="24"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
-</div>
-<h3 data-i18n="why4Title">Data That Supports Decisions</h3>
-<p data-i18n="why4Desc">The goal is not simply to create a map, but to provide information that helps assess a location, risk, or project potential.</p>
-</div>
-</div>
-</div>
-</section>
-<!-- SEKCJA: JAK WYGLĄDA WSPÓŁPRACA -->
-<section class="process process-dark" id="proces">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionProcessTitle">How Does the Process Work?</h2>
-<p class="section-subtitle" data-i18n="processSubtitle">From defining the problem to delivering the final analysis.</p>
-<div class="process-timeline">
-<!-- Krok 1 -->
-<div class="process-step-card">
-<div class="step-badge">01</div>
-<h3 data-i18n="process1Title">Define the Problem</h3>
-<p data-i18n="process1Desc">We establish the project objective, analysis scope, and expected outcome.</p>
-</div>
-<!-- Krok 2 -->
-<div class="process-step-card">
-<div class="step-badge">02</div>
-<h3 data-i18n="process2Title">Data &amp; Methodology</h3>
-<p data-i18n="process2Desc">I select the appropriate spatial data and analytical methods.</p>
-</div>
-<!-- Krok 3 -->
-<div class="process-step-card">
-<div class="step-badge">03</div>
-<h3 data-i18n="process3Title">GIS Analysis</h3>
-<p data-i18n="process3Desc">I perform the analysis, spatial modeling, or process automation.</p>
-</div>
-<!-- Krok 4 -->
-<div class="process-step-card">
-<div class="step-badge">04</div>
-<h3 data-i18n="process4Title">Results &amp; Recommendations</h3>
-<p data-i18n="process4Desc">You receive a map, report, application, or other solution tailored to the project.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="portfolio" id="portfolio">
-<div class="container">
-<h2 data-i18n="sectionPortfolioTitle">GIS Spatial Analysis Portfolio</h2>
-<p class="section-subtitle" data-i18n="portfolioSubtitle">Interactive projects demonstrating spatial analysis, terrain modeling, accessibility analysis, and network analysis.</p>
-<div class="map-grid">
-<!-- 1. Analiza potencjału działki -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/dzialka/mapa1.html?lang=en" title="Site potential analysis" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port1Title">Site Potential &amp; Hazard Analysis</h3>
-<p data-i18n="port1Desc">Distance assessment to infrastructure and utilities, including flood and landslide risk zone analysis.</p>
-</div>
-</div>
-<!-- 2. Analiza widoczności farmy PV -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/viewshed-pv/mapa2.html?lang=en" title="Renewable energy viewshed analysis" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port2Title">Viewshed Analysis for Renewable Energy</h3>
-<p data-i18n="port2Desc">Landscape impact modeling and visibility assessment for proposed photovoltaic installations.</p>
-</div>
-</div>
-<!-- 3. Mapa izochron -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/izochrony/mapa3.html?lang=en" title="Travel-time isochrone map" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port3Title">Isochrone Map – Accessibility &amp; Travel Time</h3>
-<p data-i18n="port3Desc">Travel time zone analysis by car, walking, and public transport from a selected property.</p>
-</div>
-</div>
-<!-- 4. Serwis routingowy dla nauki -->
-<div class="map-card">
-<div class="map-container">
-<iframe allowfullscreen="" class="portfolio-map" frameborder="0" height="380" src="../maps/routing/mapa4.html?lang=en" title="Routing service" width="100%"></iframe>
-</div>
-<div class="map-info">
-<h3 data-i18n="port4Title">Routing Service for Research Data</h3>
-<p data-i18n="port4Desc">Advanced network analysis and route optimization for academic, historical, and logistics projects.</p>
-</div>
-</div>
-</div>
-</div>
-</section>
-<!-- Sekcja: Kontakt -->
-<section class="contact" id="kontakt">
-<div class="container">
-<h2 class="section-title" data-i18n="sectionContactTitle">Get in Touch</h2>
-<p class="contact-subtitle" data-i18n="contactSubtitle">Looking for spatial analysis support or GIS process automation?</p>
-<p aria-live="polite" class="selected-package" hidden="" id="selected-package"></p>
-<div class="contact-info">
-<div class="contact-item">
-<span class="icon">📧</span>
-<span class="label">Email:</span>
-<a href="mailto:geniuslocids@gmail.com" id="contact-email">geniuslocids@gmail.com</a>
-</div>
-<div class="contact-item">
-<span class="icon">💼</span>
-<span class="label">LinkedIn:</span>
-<a data-i18n="contactLinkedin" href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/" target="_blank">View my profile</a>
-</div>
-<div class="contact-item">
-<span class="icon">📍</span>
-<span class="label">Google:</span>
-<a data-i18n="contactGoogle" href="https://share.google/nWn5eW4aRGr3lkeRw" target="_blank">Business Profile</a>
-</div>
-</div>
-</div>
-</section>
-<footer>
-<div class="container">
-<p>© <span id="year"></span> <span data-i18n="footerRights">Genius Loci - Spatial Analytics. All rights reserved.</span></p>
-</div>
-</footer>
-<script src="../js/script.js"></script>
-</body>
-</html>
+<div class="row"><a class="btn" href="https://danielsobczynski.github.io/viae-palaestinae/">Open atlas ↗︎</a><a class="textlink" href="viae-palaestinae/">Case study →</a></div>
+<small>Python · GDAL · JavaScript · Leaflet · SRTM</small></div>
+<div><figure class="gr-showcase-figure"><a href="viae-palaestinae/"><img src="../assets/viae/Gaza.jpg" width="1600" height="900" alt="Route from Jerusalem to Gaza with an elevation profile and estimated walking time" decoding="async" loading="lazy"></a><figcaption>Jerusalem to Gaza · 92.65 km · 23 h 41 min of modelled walking time</figcaption></figure><dl class="gr-metrics"><div><dt>Roads</dt><dd>111</dd></div><div><dt>Source sections</dt><dd>387</dd></div><div><dt>Sites</dt><dd>8,524</dd></div></dl></div></article></section><section class="wrap block" id="uslugi"><div class="heading"><span>02</span><h2>Expertise</h2></div><div class="expert"><article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V4m0 16h17M8 16v-5m5 5V6m5 10V9"/></svg><h3>Location intelligence</h3><p>I compare service areas, customer distribution and local competition.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h11a4 4 0 0 1 0 8H8a3 3 0 0 0 0 6h11M3 3h4v4H3zM17 17h4v4h-4z"/></svg><h3>Transport and mobility</h3><p>I model door-to-door trips including walking, transfers and waiting times.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8M6 9v12h12V9M10 21v-7h4v7"/></svg><h3>Real estate and investment</h3><p>I assess site capacity, zoning restrictions and access to infrastructure.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M1 20L9 5l5 9 3-5 6 11zM6 11l3 2 3-2"/></svg><h3>Environment and terrain</h3><p>I use LiDAR to model visibility and evaluate solar potential.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M7 6l-6 6 6 6m10-12 6 6-6 6M14 3l-4 18"/></svg><h3>GIS development</h3><p>I develop tools for data quality checks, layer processing and web mapping.</p></article>
+<article><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-6 10 6zM5 12v6m7-6v6m7-6v6M2 21h20"/></svg><h3>Research and archaeology</h3><p>I reconstruct historical road networks and study how terrain affects journey times.</p></article>
+</div><div class="stack"><b>Technologies</b>Python · GeoPandas · SciPy · DuckDB · PostGIS · QGIS · ArcGIS Pro · FME · MapLibre GL JS · Leaflet</div></section>
+<section class="wrap block" id="portfolio"><div class="heading"><span>03</span><h2>Analysis gallery</h2></div><div class="gallery"><a href="../maps/dzialka/mapa1.html?lang=en"><span>01</span> Site surroundings <b>↗︎</b></a><a href="../maps/viewshed-pv/mapa2.html?lang=en"><span>02</span> Solar farm visibility <b>↗︎</b></a><a href="../maps/izochrony/mapa3.html?lang=en"><span>03</span> Travel time zones <b>↗︎</b></a><a href="../maps/routing/mapa4.html?lang=en"><span>04</span> Research routes <b>↗︎</b></a></div></section>
+<section class="bio" id="dlaczego"><div class="wrap block"><div class="heading"><span>04</span><h2>About me</h2></div>
+<div class="split"><div><h3>Daniel Sobczyński</h3><p>Geospatial Data Scientist &amp; GIS Engineer</p>
+<div class="row"><a class="textlink" href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/">LinkedIn ↗︎</a><a class="textlink" href="https://github.com/DanielSobczynski">GitHub ↗︎</a></div></div>
+<div><p>My work connects geoinformatics with archaeology. I developed GIS automation tools for international clients and studied how terrain shaped ancient routes at Jagiellonian University. Today I apply related methods to transport networks in Kraków.</p>
+<ul><li>MSc in GIS · Jagiellonian University</li><li>BEng in Geoinformatics · AGH University of Krakow</li><li>Esri ArcGIS Pro Associate</li></ul></div></div></div></section>
+<section class="wrap block" id="pakiety"><div class="heading"><span>05</span><h2>Services and pricing</h2></div>
+<p>Select a service to see what the estimate covers.</p><details><summary>Property & Site Intelligence<small>from PLN 500</small></summary>
+<div class="split"><div><p>Assess a plot, property, or investment surroundings to understand location potential and key spatial factors.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Property%20%26%20Site%20Intelligence">Request a quote ↗︎</a></div><ul><li data-i18n="pkg1Item1">Surroundings, infrastructure, and accessibility</li><li data-i18n="pkg1Item2">Constraints, risks, and planning context</li><li data-i18n="pkg1Item3">Analytical map and findings report</li></ul></div></details><details><summary>Accessibility & Catchment Analysis<small>from PLN 800</small></summary>
+<div class="split"><div><p>Assess service accessibility, catchment areas, and market reach based on travel time and distance.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Accessibility%20%26%20Catchment%20Analysis">Request a quote ↗︎</a></div><ul><li data-i18n="pkg3Item1">Isochrones and service areas</li><li data-i18n="pkg3Item2">Walking, driving, or transit accessibility</li><li data-i18n="pkg3Item3">Customer, service, and competitor catchments</li></ul></div></details><details><summary>Location Suitability Analysis<small>from PLN 1,000</small></summary>
+<div class="split"><div><p>Assess and compare locations based on criteria, spatial data, constraints, and client priorities.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Location%20Suitability%20Analysis">Request a quote ↗︎</a></div><ul><li data-i18n="pkg2Item1">Criteria definition and multi-criteria analysis</li><li data-i18n="pkg2Item2">Identifying suitable and excluded areas</li><li data-i18n="pkg2Item3">Ranking or comparing alternatives</li></ul></div></details><details><summary>Network & Spatial Optimization<small>from PLN 1,200</small></summary>
+<div class="split"><div><p>Network and spatial analysis for logistics, route planning, and resource allocation.</p><a class="textlink" href="mailto:geniuslocids@gmail.com?subject=Network%20%26%20Spatial%20Optimization">Request a quote ↗︎</a></div><ul><li data-i18n="pkg4Item1">Routing and transport network analysis</li><li data-i18n="pkg4Item2">Route, facility, and location optimization</li><li data-i18n="pkg4Item3">Scenario modelling and recommendations</li></ul></div></details><p id="proces">After discussing your goals, I check data availability and confirm the fee and timeline. I deliver the findings as a map, report or application.</p></section>
+<section class="wrap block" id="kontakt"><div class="heading"><span>06</span><h2>Let’s discuss your project</h2></div>
+<div class="row"><a class="btn" href="mailto:geniuslocids@gmail.com">geniuslocids@gmail.com ↗︎</a><a class="textlink" href="https://share.google/nWn5eW4aRGr3lkeRw">Google Business Profile ↗︎</a></div></section></main>
+<footer class="end"><div class="wrap"><a href="./">© Genius Loci · Daniel Sobczyński</a><a href="https://github.com/DanielSobczynski">GitHub ↗︎</a><a href="https://www.linkedin.com/in/daniel-sobczy%C5%84ski-12565429b/">LinkedIn ↗︎</a><a href="mailto:geniuslocids@gmail.com">geniuslocids@gmail.com</a><a href="#home">Back to top ↑</a></div></footer></body></html>
